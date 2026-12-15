@@ -1,0 +1,8 @@
+Python 3.12.14
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+scipy==1.17.0
+quant-math ff30350f30526a521f5d4c258cf1c86234ee6700
+quant-ai 24e1bbc0dc0e4a9514d282bcb5ad5553d4b2efaf
+quant-fusion 6747c4b871c4d9f83aac5daf228e72bb9fd7a6ea
