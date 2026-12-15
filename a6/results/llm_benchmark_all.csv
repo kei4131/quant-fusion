@@ -1,0 +1,6 @@
+model,ctx,kv_cache,max_tokens,mean_prompt_toks,cold_ttft_s,warm_decide_ttft_s,mean_total_s,gen_tok_s,json_parse_rate,protocol_ok_rate,truncation_rate,peak_vram_mib,verdict
+Qwen2.5-3B-Instruct-Q4_K_M,49152,q8_0,512,29298.6,8.93,4.303,8.331,58.02,1.0,0.4,0.0,4750,"Fast but weak semantics (leaks sl/tp1 on hold, narrow 1.12 ATR zone)"
+Qwen3-4B-Q4_K_M (mt=512),49152,q4_0,512,29304.6,14.308,7.309,25.589,33.57,0.0,0.0,1.0,6462,Unusable: thinking loop exhausts 512 tokens even with --reasoning-budget 0
+Qwen3-4B-Q4_K_M (mt=2048),49152,q4_0,2048,29098.0,14.191,16.147,74.46,33.05,0.0,0.0,1.0,6452,Unusable: thinking loop exhausts 2048 tokens (3/3 calls truncated at ~75s/call)
+Qwen2.5-7B-Instruct-Q4_K_M (q4 KV),40960,q4_0,512,29298.6,16.59,7.654,28.006,30.97,0.0,0.0,1.0,6976,Failed: q4_0 KV cache triggers attention gibberish collapse on Qwen2.5-7B
+Qwen2.5-7B-Instruct-Q4_K_M (q8 KV),32768,q8_0,512,29298.6,16.352,7.388,17.741,32.3,1.0,0.4,0.0,7233,"Selected primary: 100% JSON, valid >3 ATR zones, clean 0 fields on hold; note prompt ambiguity causes cycle='M15'/'H1' and YaRN >32K collapses at 35.9K toks"

@@ -1,0 +1,547 @@
+{
+  "v0_qwen7b_orig": {
+    "arm": "v0_qwen7b_orig",
+    "episodes": 2,
+    "traded": 2,
+    "legitimate_skips": 0,
+    "unfilled_or_timeout_no_trade": 0,
+    "cycle_aligned_rate": 0.5,
+    "n_json_fallback_total": 0,
+    "n_rule_rr_clamped_total": 0,
+    "n_v2_rejected_total": 0,
+    "trades": {
+      "long_count": 2,
+      "short_count": 0,
+      "limit_count": 0,
+      "stop_count": 0,
+      "win_rate_gross": 0.0,
+      "mean_gross_R": -1.0,
+      "mean_net_0bp_R": null,
+      "mean_net_5bp_R": null,
+      "mean_net_12bp_R": null,
+      "mean_net_hybrid_R": null,
+      "mean_gross_bps": null,
+      "mean_funding_bps": null,
+      "mean_net_5bp_bps": null,
+      "mean_mfe_R": 0.518,
+      "mean_mae_R": -8.8175,
+      "mean_adv_sel_1h_bps": -261.5,
+      "dir_correct_4h_rate": 0.0,
+      "dir_correct_20h_rate": 0.0,
+      "mean_fixed_4h_R": -2.7569,
+      "mean_fixed_8h_R": -2.7217,
+      "mean_fixed_20h_R": -5.1283,
+      "tp1_hit_rate": 0.0
+    },
+    "by_side": {
+      "buy": {
+        "n": 2,
+        "mean_gross_R": -1.0,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": -261.5
+      }
+    },
+    "by_order_kind": {
+      "": {
+        "n": 2,
+        "mean_gross_R": -1.0,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": -261.5
+      }
+    },
+    "by_prior_regime": {
+      "range_chop": {
+        "n": 2,
+        "mean_gross_R": -1.0,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": -261.5
+      }
+    },
+    "by_period": {
+      "2024_2025": {
+        "n": 2,
+        "mean_gross_R": -1.0,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": -261.5
+      }
+    }
+  },
+  "v0_qwen7b_compact": {
+    "arm": "v0_qwen7b_compact",
+    "episodes": 3,
+    "traded": 3,
+    "legitimate_skips": 0,
+    "unfilled_or_timeout_no_trade": 0,
+    "cycle_aligned_rate": 0.0,
+    "n_json_fallback_total": 0,
+    "n_rule_rr_clamped_total": 9,
+    "n_v2_rejected_total": 0,
+    "trades": {
+      "long_count": 3,
+      "short_count": 0,
+      "limit_count": 0,
+      "stop_count": 0,
+      "win_rate_gross": 0.6667,
+      "mean_gross_R": 0.533,
+      "mean_net_0bp_R": null,
+      "mean_net_5bp_R": null,
+      "mean_net_12bp_R": null,
+      "mean_net_hybrid_R": null,
+      "mean_gross_bps": null,
+      "mean_funding_bps": null,
+      "mean_net_5bp_bps": null,
+      "mean_mfe_R": 2.7723,
+      "mean_mae_R": -4.809,
+      "mean_adv_sel_1h_bps": 0.38,
+      "dir_correct_4h_rate": 0.3333,
+      "dir_correct_20h_rate": 0.6667,
+      "mean_fixed_4h_R": -0.8473,
+      "mean_fixed_8h_R": -1.6236,
+      "mean_fixed_20h_R": -1.1305,
+      "tp1_hit_rate": 0.0
+    },
+    "by_side": {
+      "buy": {
+        "n": 3,
+        "mean_gross_R": 0.533,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 0.38
+      }
+    },
+    "by_order_kind": {
+      "": {
+        "n": 3,
+        "mean_gross_R": 0.533,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 0.38
+      }
+    },
+    "by_prior_regime": {
+      "range_chop": {
+        "n": 1,
+        "mean_gross_R": 1.1157,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 82.5
+      },
+      "uptrend": {
+        "n": 2,
+        "mean_gross_R": 0.2416,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": -40.67
+      }
+    },
+    "by_period": {
+      "2024_2025": {
+        "n": 3,
+        "mean_gross_R": 0.533,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 0.38
+      }
+    }
+  },
+  "rule_dummy_v0": {
+    "arm": "rule_dummy_v0",
+    "episodes": 36,
+    "traded": 36,
+    "legitimate_skips": 0,
+    "unfilled_or_timeout_no_trade": 0,
+    "cycle_aligned_rate": 0.4167,
+    "n_json_fallback_total": 0,
+    "n_rule_rr_clamped_total": 0,
+    "n_v2_rejected_total": 0,
+    "trades": {
+      "long_count": 17,
+      "short_count": 19,
+      "limit_count": 0,
+      "stop_count": 0,
+      "win_rate_gross": 0.6389,
+      "mean_gross_R": 0.6236,
+      "mean_net_0bp_R": null,
+      "mean_net_5bp_R": null,
+      "mean_net_12bp_R": null,
+      "mean_net_hybrid_R": null,
+      "mean_gross_bps": null,
+      "mean_funding_bps": null,
+      "mean_net_5bp_bps": null,
+      "mean_mfe_R": 8.5086,
+      "mean_mae_R": -10.9531,
+      "mean_adv_sel_1h_bps": 11.95,
+      "dir_correct_4h_rate": 0.5278,
+      "dir_correct_20h_rate": 0.5278,
+      "mean_fixed_4h_R": -1.3284,
+      "mean_fixed_8h_R": -1.8609,
+      "mean_fixed_20h_R": -2.623,
+      "tp1_hit_rate": 0.0
+    },
+    "by_side": {
+      "buy": {
+        "n": 17,
+        "mean_gross_R": 0.6853,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 19.27
+      },
+      "sell": {
+        "n": 19,
+        "mean_gross_R": 0.5684,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 5.41
+      }
+    },
+    "by_order_kind": {
+      "": {
+        "n": 36,
+        "mean_gross_R": 0.6236,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 11.95
+      }
+    },
+    "by_prior_regime": {
+      "downtrend": {
+        "n": 4,
+        "mean_gross_R": 0.8625,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 2.97
+      },
+      "range_chop": {
+        "n": 26,
+        "mean_gross_R": 0.5096,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 10.01
+      },
+      "uptrend": {
+        "n": 6,
+        "mean_gross_R": 0.9583,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 26.37
+      }
+    },
+    "by_period": {
+      "2024_2025": {
+        "n": 25,
+        "mean_gross_R": 0.948,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": 22.57
+      },
+      "2026_observed": {
+        "n": 11,
+        "mean_gross_R": -0.1136,
+        "mean_net_5bp_R": null,
+        "mean_net_5bp_bps": null,
+        "adv_sel_1h_bps": -12.16
+      }
+    }
+  },
+  "rule_dummy_v2": {
+    "arm": "rule_dummy_v2",
+    "episodes": 36,
+    "traded": 33,
+    "legitimate_skips": 0,
+    "unfilled_or_timeout_no_trade": 3,
+    "cycle_aligned_rate": 0.4167,
+    "n_json_fallback_total": 0,
+    "n_rule_rr_clamped_total": 0,
+    "n_v2_rejected_total": 466,
+    "trades": {
+      "long_count": 16,
+      "short_count": 17,
+      "limit_count": 0,
+      "stop_count": 33,
+      "win_rate_gross": 0.2121,
+      "mean_gross_R": -0.453,
+      "mean_net_0bp_R": -0.4529,
+      "mean_net_5bp_R": -1.0329,
+      "mean_net_12bp_R": -1.8449,
+      "mean_net_hybrid_R": -1.0137,
+      "mean_gross_bps": -7.28,
+      "mean_funding_bps": -0.0,
+      "mean_net_5bp_bps": -17.29,
+      "mean_mfe_R": 6.964,
+      "mean_mae_R": -5.892,
+      "mean_adv_sel_1h_bps": 1.22,
+      "dir_correct_4h_rate": 0.5455,
+      "dir_correct_20h_rate": 0.6667,
+      "mean_fixed_4h_R": 0.3517,
+      "mean_fixed_8h_R": 2.5291,
+      "mean_fixed_20h_R": 3.5558,
+      "tp1_hit_rate": 0.2121
+    },
+    "by_side": {
+      "buy": {
+        "n": 16,
+        "mean_gross_R": -0.6062,
+        "mean_net_5bp_R": -1.2716,
+        "mean_net_5bp_bps": -22.63,
+        "adv_sel_1h_bps": 5.54
+      },
+      "sell": {
+        "n": 17,
+        "mean_gross_R": -0.3088,
+        "mean_net_5bp_R": -0.8082,
+        "mean_net_5bp_bps": -12.26,
+        "adv_sel_1h_bps": -2.85
+      }
+    },
+    "by_order_kind": {
+      "stop": {
+        "n": 33,
+        "mean_gross_R": -0.453,
+        "mean_net_5bp_R": -1.0329,
+        "mean_net_5bp_bps": -17.29,
+        "adv_sel_1h_bps": 1.22
+      }
+    },
+    "by_prior_regime": {
+      "downtrend": {
+        "n": 3,
+        "mean_gross_R": -1.0,
+        "mean_net_5bp_R": -1.8838,
+        "mean_net_5bp_bps": -21.55,
+        "adv_sel_1h_bps": 11.2
+      },
+      "range_chop": {
+        "n": 24,
+        "mean_gross_R": -0.2958,
+        "mean_net_5bp_R": -0.8705,
+        "mean_net_5bp_bps": -13.27,
+        "adv_sel_1h_bps": -2.64
+      },
+      "uptrend": {
+        "n": 6,
+        "mean_gross_R": -0.8083,
+        "mean_net_5bp_R": -1.2569,
+        "mean_net_5bp_bps": -31.21,
+        "adv_sel_1h_bps": 11.68
+      }
+    },
+    "by_period": {
+      "2024_2025": {
+        "n": 23,
+        "mean_gross_R": -0.4022,
+        "mean_net_5bp_R": -0.9831,
+        "mean_net_5bp_bps": -14.96,
+        "adv_sel_1h_bps": 14.72
+      },
+      "2026_observed": {
+        "n": 10,
+        "mean_gross_R": -0.57,
+        "mean_net_5bp_R": -1.1473,
+        "mean_net_5bp_bps": -22.65,
+        "adv_sel_1h_bps": -29.82
+      }
+    }
+  },
+  "rule_breakout_v2": {
+    "arm": "rule_breakout_v2",
+    "episodes": 36,
+    "traded": 33,
+    "legitimate_skips": 0,
+    "unfilled_or_timeout_no_trade": 3,
+    "cycle_aligned_rate": 0.3889,
+    "n_json_fallback_total": 0,
+    "n_rule_rr_clamped_total": 0,
+    "n_v2_rejected_total": 0,
+    "trades": {
+      "long_count": 19,
+      "short_count": 14,
+      "limit_count": 0,
+      "stop_count": 33,
+      "win_rate_gross": 0.3939,
+      "mean_gross_R": -0.1163,
+      "mean_net_0bp_R": -0.1187,
+      "mean_net_5bp_R": -0.277,
+      "mean_net_12bp_R": -0.4986,
+      "mean_net_hybrid_R": -0.2633,
+      "mean_gross_bps": -10.91,
+      "mean_funding_bps": -0.15,
+      "mean_net_5bp_bps": -21.08,
+      "mean_mfe_R": 2.7596,
+      "mean_mae_R": -1.6595,
+      "mean_adv_sel_1h_bps": 8.08,
+      "dir_correct_4h_rate": 0.5152,
+      "dir_correct_20h_rate": 0.6364,
+      "mean_fixed_4h_R": 0.4332,
+      "mean_fixed_8h_R": 0.2282,
+      "mean_fixed_20h_R": 1.1193,
+      "tp1_hit_rate": 0.3636
+    },
+    "by_side": {
+      "buy": {
+        "n": 19,
+        "mean_gross_R": 0.16,
+        "mean_net_5bp_R": -0.0158,
+        "mean_net_5bp_bps": 5.04,
+        "adv_sel_1h_bps": 13.76
+      },
+      "sell": {
+        "n": 14,
+        "mean_gross_R": -0.4913,
+        "mean_net_5bp_R": -0.6315,
+        "mean_net_5bp_bps": -56.53,
+        "adv_sel_1h_bps": 0.37
+      }
+    },
+    "by_order_kind": {
+      "stop": {
+        "n": 33,
+        "mean_gross_R": -0.1163,
+        "mean_net_5bp_R": -0.277,
+        "mean_net_5bp_bps": -21.08,
+        "adv_sel_1h_bps": 8.08
+      }
+    },
+    "by_prior_regime": {
+      "downtrend": {
+        "n": 4,
+        "mean_gross_R": -0.3125,
+        "mean_net_5bp_R": -0.4562,
+        "mean_net_5bp_bps": -42.68,
+        "adv_sel_1h_bps": -1.03
+      },
+      "range_chop": {
+        "n": 24,
+        "mean_gross_R": -0.1422,
+        "mean_net_5bp_R": -0.3132,
+        "mean_net_5bp_bps": -26.4,
+        "adv_sel_1h_bps": 5.16
+      },
+      "uptrend": {
+        "n": 5,
+        "mean_gross_R": 0.1652,
+        "mean_net_5bp_R": 0.0403,
+        "mean_net_5bp_bps": 21.72,
+        "adv_sel_1h_bps": 29.36
+      }
+    },
+    "by_period": {
+      "2024_2025": {
+        "n": 22,
+        "mean_gross_R": -0.2631,
+        "mean_net_5bp_R": -0.4171,
+        "mean_net_5bp_bps": -31.47,
+        "adv_sel_1h_bps": 6.33
+      },
+      "2026_observed": {
+        "n": 11,
+        "mean_gross_R": 0.1774,
+        "mean_net_5bp_R": 0.0033,
+        "mean_net_5bp_bps": -0.3,
+        "adv_sel_1h_bps": 11.56
+      }
+    }
+  },
+  "rule_limit_v2": {
+    "arm": "rule_limit_v2",
+    "episodes": 36,
+    "traded": 28,
+    "legitimate_skips": 0,
+    "unfilled_or_timeout_no_trade": 8,
+    "cycle_aligned_rate": 0.3889,
+    "n_json_fallback_total": 0,
+    "n_rule_rr_clamped_total": 0,
+    "n_v2_rejected_total": 0,
+    "trades": {
+      "long_count": 15,
+      "short_count": 13,
+      "limit_count": 28,
+      "stop_count": 0,
+      "win_rate_gross": 0.5714,
+      "mean_gross_R": 0.1816,
+      "mean_net_0bp_R": 0.1808,
+      "mean_net_5bp_R": 0.0243,
+      "mean_net_12bp_R": -0.1948,
+      "mean_net_hybrid_R": 0.0881,
+      "mean_gross_bps": 17.17,
+      "mean_funding_bps": 0.03,
+      "mean_net_5bp_bps": 7.2,
+      "mean_mfe_R": 2.3807,
+      "mean_mae_R": -1.4361,
+      "mean_adv_sel_1h_bps": 1.04,
+      "dir_correct_4h_rate": 0.4643,
+      "dir_correct_20h_rate": 0.5714,
+      "mean_fixed_4h_R": 0.3134,
+      "mean_fixed_8h_R": 0.4125,
+      "mean_fixed_20h_R": 0.5762,
+      "tp1_hit_rate": 0.4286
+    },
+    "by_side": {
+      "buy": {
+        "n": 15,
+        "mean_gross_R": 0.0632,
+        "mean_net_5bp_R": -0.1109,
+        "mean_net_5bp_bps": -7.98,
+        "adv_sel_1h_bps": -2.06
+      },
+      "sell": {
+        "n": 13,
+        "mean_gross_R": 0.3182,
+        "mean_net_5bp_R": 0.1802,
+        "mean_net_5bp_bps": 24.73,
+        "adv_sel_1h_bps": 4.63
+      }
+    },
+    "by_order_kind": {
+      "limit": {
+        "n": 28,
+        "mean_gross_R": 0.1816,
+        "mean_net_5bp_R": 0.0243,
+        "mean_net_5bp_bps": 7.2,
+        "adv_sel_1h_bps": 1.04
+      }
+    },
+    "by_prior_regime": {
+      "downtrend": {
+        "n": 3,
+        "mean_gross_R": 0.3859,
+        "mean_net_5bp_R": 0.2367,
+        "mean_net_5bp_bps": 71.13,
+        "adv_sel_1h_bps": -8.59
+      },
+      "range_chop": {
+        "n": 21,
+        "mean_gross_R": 0.1929,
+        "mean_net_5bp_R": 0.028,
+        "mean_net_5bp_bps": 5.2,
+        "adv_sel_1h_bps": 1.5
+      },
+      "uptrend": {
+        "n": 4,
+        "mean_gross_R": -0.0312,
+        "mean_net_5bp_R": -0.1546,
+        "mean_net_5bp_bps": -30.23,
+        "adv_sel_1h_bps": 5.88
+      }
+    },
+    "by_period": {
+      "2024_2025": {
+        "n": 21,
+        "mean_gross_R": 0.2926,
+        "mean_net_5bp_R": 0.1441,
+        "mean_net_5bp_bps": 7.83,
+        "adv_sel_1h_bps": 2.29
+      },
+      "2026_observed": {
+        "n": 7,
+        "mean_gross_R": -0.1513,
+        "mean_net_5bp_R": -0.3352,
+        "mean_net_5bp_bps": 5.34,
+        "adv_sel_1h_bps": -2.7
+      }
+    }
+  }
+}

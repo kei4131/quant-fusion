@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-15T04:51:49.040496+00:00",
+  "source": "https://data.binance.vision/data/futures/um/monthly",
+  "assets": {
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "market": "binance_futures_um",
+      "m15_rows": 137280,
+      "m15_gaps_filled": 0,
+      "m15_start_utc": "2023-01-01T00:00:00+00:00",
+      "m15_end_utc": "2026-11-30T23:45:00+00:00",
+      "h1_rows": 34320,
+      "funding_rows": 4290,
+      "funding_start_utc": "2023-01-01T00:00:00+00:00",
+      "funding_end_utc": "2026-11-30T16:00:00+00:00",
+      "funding_mean_bps": 0.6538,
+      "funding_min_bps": -1.5178,
+      "funding_max_bps": 8.8148,
+      "funding_intervals": [
+        8.0
+      ],
+      "m15_sha256": "958604ed25131386367606a085059c9b70e9cbe1882b15df1d54c989faf17174",
+      "h1_sha256": "c01c5a6bef585655179f7a022a0cfcdc8fc99c53da82af01173b168fb8ca97e0",
+      "funding_sha256": "53edd71aeba4427b07f898dc2177f9663744efa16fd6820f4099a61132a1104f",
+      "kline_months_count": 47,
+      "funding_months_count": 47
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "market": "binance_futures_um",
+      "m15_rows": 137280,
+      "m15_gaps_filled": 0,
+      "m15_start_utc": "2023-01-01T00:00:00+00:00",
+      "m15_end_utc": "2026-11-30T23:45:00+00:00",
+      "h1_rows": 34320,
+      "funding_rows": 4290,
+      "funding_start_utc": "2023-01-01T00:00:00+00:00",
+      "funding_end_utc": "2026-11-30T16:00:00+00:00",
+      "funding_mean_bps": 0.657,
+      "funding_min_bps": -3.6526,
+      "funding_max_bps": 10.1724,
+      "funding_intervals": [
+        8.0
+      ],
+      "m15_sha256": "aedf77cc17affeec9045a44e54a93c78be8e061e9f751ba6bf00ad1ffa55c11c",
+      "h1_sha256": "88a03cf035f7c33caaa0e9914d37101fe1471e2af108cef2130383873b778146",
+      "funding_sha256": "bf6ea7de80fcf3efc582ac2947336087d4d42f4ae5cd6c4475e373cdba9aac9e",
+      "kline_months_count": 47,
+      "funding_months_count": 47
+    },
+    "SOLUSDT": {
+      "symbol": "SOLUSDT",
+      "market": "binance_futures_um",
+      "m15_rows": 137280,
+      "m15_gaps_filled": 0,
+      "m15_start_utc": "2023-01-01T00:00:00+00:00",
+      "m15_end_utc": "2026-11-30T23:45:00+00:00",
+      "h1_rows": 34320,
+      "funding_rows": 4290,
+      "funding_start_utc": "2023-01-01T00:00:00+00:00",
+      "funding_end_utc": "2026-11-30T16:00:00+00:00",
+      "funding_mean_bps": 0.3502,
+      "funding_min_bps": -92.7078,
+      "funding_max_bps": 11.9261,
+      "funding_intervals": [
+        8.0
+      ],
+      "m15_sha256": "f3df172b0109241ffdc1474c94466c04d412d6504a8d836d7690a1fae64752f6",
+      "h1_sha256": "a5c56d686b6f17968d7b43425df62859bb3dc29bb7662286fd9933e291b2ed56",
+      "funding_sha256": "433f42e289808882931fbff96dd5e2440327dfcfa3347f1fa1eeaf9dd3f22ba7",
+      "kline_months_count": 47,
+      "funding_months_count": 47
+    }
+  },
+  "microstructure_db": "market_perp.sqlite3"
+}

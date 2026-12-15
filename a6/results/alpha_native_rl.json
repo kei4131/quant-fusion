@@ -1,0 +1,2117 @@
+{
+  "arm": "native_rl",
+  "fix_wf_gap": false,
+  "fix_ent_floor": false,
+  "norm_mode": "native_cs",
+  "checkpoints": {
+    "50": {
+      "pt_file": "ckpt_step_0050.pt",
+      "step": 50,
+      "best_val_score": 1.570092,
+      "best_tokens": [
+        62,
+        43,
+        77,
+        56,
+        117,
+        116,
+        4,
+        72
+      ],
+      "best_formula": "RET_ENTROPY_20 -> CMF_20 -> TS_MEAN_5 -> SAR_DIST -> POWER -> MAX -> SLOPE20 -> GATE",
+      "eval": {
+        "norm_mode": "native_cs",
+        "splits_panel": {
+          "train_2023": {
+            "n_assets": 3,
+            "n_bars": 8758,
+            "avg_abs_pos": 0.5849,
+            "long_frac": 0.4436,
+            "short_frac": 0.5281,
+            "flat_frac": 0.0284,
+            "total_turnover_per_asset": 526.93,
+            "hourly_turnover": 0.060165,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 82.923,
+                "max_dd_pct": -7.657,
+                "ann_sharpe": 3.544,
+                "gross_sum_pct": 61.879,
+                "funding_sum_pct": 0.037,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 31.656,
+                    "max_dd_pct": -16.799,
+                    "funding_cum_pct": 0.261
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 17.58,
+                    "max_dd_pct": -23.736,
+                    "funding_cum_pct": -0.071
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 211.246,
+                    "max_dd_pct": -33.841,
+                    "funding_cum_pct": -0.08
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": 56.177,
+                "max_dd_pct": -10.08,
+                "ann_sharpe": 2.639,
+                "gross_sum_pct": 61.879,
+                "funding_sum_pct": 0.037,
+                "fee_sum_pct": 15.808,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 12.826,
+                    "max_dd_pct": -19.266,
+                    "funding_cum_pct": 0.261
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -0.1,
+                    "max_dd_pct": -28.756,
+                    "funding_cum_pct": -0.071
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 166.034,
+                    "max_dd_pct": -36.276,
+                    "funding_cum_pct": -0.08
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": 40.555,
+                "max_dd_pct": -12.024,
+                "ann_sharpe": 2.035,
+                "gross_sum_pct": 61.879,
+                "funding_sum_pct": 0.037,
+                "fee_sum_pct": 26.346,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 1.793,
+                    "max_dd_pct": -24.222,
+                    "funding_cum_pct": 0.261
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -10.384,
+                    "max_dd_pct": -31.989,
+                    "funding_cum_pct": -0.071
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 139.601,
+                    "max_dd_pct": -37.85,
+                    "funding_cum_pct": -0.08
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -2.808,
+                "max_dd_pct": -23.797,
+                "ann_sharpe": -0.075,
+                "gross_sum_pct": 61.879,
+                "funding_sum_pct": 0.037,
+                "fee_sum_pct": 63.231,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -28.998,
+                    "max_dd_pct": -45.052,
+                    "funding_cum_pct": 0.261
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -38.734,
+                    "max_dd_pct": -44.426,
+                    "funding_cum_pct": -0.071
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 66.106,
+                    "max_dd_pct": -43.06,
+                    "funding_cum_pct": -0.08
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 60.75
+          },
+          "dev_2024_2025": {
+            "n_assets": 3,
+            "n_bars": 17542,
+            "avg_abs_pos": 0.5872,
+            "long_frac": 0.4371,
+            "short_frac": 0.5394,
+            "flat_frac": 0.0235,
+            "total_turnover_per_asset": 1113.55,
+            "hourly_turnover": 0.063479,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 20.054,
+                "max_dd_pct": -25.642,
+                "ann_sharpe": 0.68,
+                "gross_sum_pct": 20.608,
+                "funding_sum_pct": -0.047,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 0.969,
+                    "max_dd_pct": -47.108,
+                    "funding_cum_pct": -0.082
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 3.952,
+                    "max_dd_pct": -39.505,
+                    "funding_cum_pct": -0.021
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -4.23,
+                    "max_dd_pct": -74.626,
+                    "funding_cum_pct": -0.038
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -14.042,
+                "max_dd_pct": -37.324,
+                "ann_sharpe": -0.425,
+                "gross_sum_pct": 20.608,
+                "funding_sum_pct": -0.047,
+                "fee_sum_pct": 33.407,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -28.067,
+                    "max_dd_pct": -55.729,
+                    "funding_cum_pct": -0.082
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -25.203,
+                    "max_dd_pct": -50.468,
+                    "funding_cum_pct": -0.021
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -31.429,
+                    "max_dd_pct": -78.206,
+                    "funding_cum_pct": -0.038
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -31.206,
+                "max_dd_pct": -45.144,
+                "ann_sharpe": -1.16,
+                "gross_sum_pct": 20.608,
+                "funding_sum_pct": -0.047,
+                "fee_sum_pct": 55.678,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -42.622,
+                    "max_dd_pct": -63.376,
+                    "funding_cum_pct": -0.082
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -39.942,
+                    "max_dd_pct": -56.65,
+                    "funding_cum_pct": -0.021
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -45.122,
+                    "max_dd_pct": -80.307,
+                    "funding_cum_pct": -0.038
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -68.455,
+                "max_dd_pct": -71.759,
+                "ann_sharpe": -3.721,
+                "gross_sum_pct": 20.608,
+                "funding_sum_pct": -0.047,
+                "fee_sum_pct": 133.626,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -73.996,
+                    "max_dd_pct": -81.144,
+                    "funding_cum_pct": -0.082
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -72.143,
+                    "max_dd_pct": -76.607,
+                    "funding_cum_pct": -0.021
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -74.837,
+                    "max_dd_pct": -86.191,
+                    "funding_cum_pct": -0.038
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 20.325
+          },
+          "observed_2026": {
+            "n_assets": 3,
+            "n_bars": 8014,
+            "avg_abs_pos": 0.5804,
+            "long_frac": 0.4506,
+            "short_frac": 0.5155,
+            "flat_frac": 0.0339,
+            "total_turnover_per_asset": 549.38,
+            "hourly_turnover": 0.068552,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 0.89,
+                "max_dd_pct": -6.887,
+                "ann_sharpe": 0.158,
+                "gross_sum_pct": 1.425,
+                "funding_sum_pct": -0.219,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -11.792,
+                    "max_dd_pct": -28.668,
+                    "funding_cum_pct": 0.128
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -24.713,
+                    "max_dd_pct": -34.996,
+                    "funding_cum_pct": -0.168
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 32.609,
+                    "max_dd_pct": -21.203,
+                    "funding_cum_pct": -0.617
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -14.441,
+                "max_dd_pct": -17.889,
+                "ann_sharpe": -1.993,
+                "gross_sum_pct": 1.425,
+                "funding_sum_pct": -0.219,
+                "fee_sum_pct": 16.481,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -25.354,
+                    "max_dd_pct": -35.392,
+                    "funding_cum_pct": 0.128
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -35.944,
+                    "max_dd_pct": -43.579,
+                    "funding_cum_pct": -0.168
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 12.325,
+                    "max_dd_pct": -24.579,
+                    "funding_cum_pct": -0.617
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -23.345,
+                "max_dd_pct": -25.557,
+                "ann_sharpe": -3.42,
+                "gross_sum_pct": 1.425,
+                "funding_sum_pct": -0.219,
+                "fee_sum_pct": 27.469,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -33.217,
+                    "max_dd_pct": -39.52,
+                    "funding_cum_pct": 0.128
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -42.485,
+                    "max_dd_pct": -48.662,
+                    "funding_cum_pct": -0.168
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 0.556,
+                    "max_dd_pct": -28.15,
+                    "funding_cum_pct": -0.617
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -47.822,
+                "max_dd_pct": -48.011,
+                "ann_sharpe": -8.329,
+                "gross_sum_pct": 1.425,
+                "funding_sum_pct": -0.219,
+                "fee_sum_pct": 65.926,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -54.768,
+                    "max_dd_pct": -56.366,
+                    "funding_cum_pct": 0.128
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -60.551,
+                    "max_dd_pct": -63.11,
+                    "funding_cum_pct": -0.168
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -31.746,
+                    "max_dd_pct": -41.173,
+                    "funding_cum_pct": -0.617
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 1.497
+          }
+        },
+        "splits_n1_cli_sim": {
+          "train_2023": {
+            "n_assets": 3,
+            "n_bars": 8758,
+            "avg_abs_pos": 0.4221,
+            "long_frac": 0.1844,
+            "short_frac": 0.7408,
+            "flat_frac": 0.0748,
+            "total_turnover_per_asset": 150.84,
+            "hourly_turnover": 0.017223,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 32.408,
+                "max_dd_pct": -10.77,
+                "ann_sharpe": 1.214,
+                "gross_sum_pct": 30.462,
+                "funding_sum_pct": 0.947,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 23.381,
+                    "max_dd_pct": -18.229,
+                    "funding_cum_pct": 1.301
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 16.782,
+                    "max_dd_pct": -12.774,
+                    "funding_cum_pct": 0.925
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 48.005,
+                    "max_dd_pct": -23.734,
+                    "funding_cum_pct": 0.615
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": 26.549,
+                "max_dd_pct": -11.894,
+                "ann_sharpe": 1.039,
+                "gross_sum_pct": 30.462,
+                "funding_sum_pct": 0.947,
+                "fee_sum_pct": 4.525,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 17.898,
+                    "max_dd_pct": -20.048,
+                    "funding_cum_pct": 1.301
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 11.681,
+                    "max_dd_pct": -15.395,
+                    "funding_cum_pct": 0.925
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 41.402,
+                    "max_dd_pct": -23.958,
+                    "funding_cum_pct": 0.615
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": 22.788,
+                "max_dd_pct": -12.636,
+                "ann_sharpe": 0.923,
+                "gross_sum_pct": 30.462,
+                "funding_sum_pct": 0.947,
+                "fee_sum_pct": 7.542,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 14.378,
+                    "max_dd_pct": -21.819,
+                    "funding_cum_pct": 1.301
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 8.405,
+                    "max_dd_pct": -17.347,
+                    "funding_cum_pct": 0.925
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 37.165,
+                    "max_dd_pct": -24.107,
+                    "funding_cum_pct": 0.615
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": 10.483,
+                "max_dd_pct": -15.527,
+                "ann_sharpe": 0.514,
+                "gross_sum_pct": 30.462,
+                "funding_sum_pct": 0.947,
+                "fee_sum_pct": 18.101,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 2.865,
+                    "max_dd_pct": -28.184,
+                    "funding_cum_pct": 1.301
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -2.324,
+                    "max_dd_pct": -23.832,
+                    "funding_cum_pct": 0.925
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 23.31,
+                    "max_dd_pct": -25.089,
+                    "funding_cum_pct": 0.615
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 31.598
+          },
+          "dev_2024_2025": {
+            "n_assets": 3,
+            "n_bars": 17542,
+            "avg_abs_pos": 0.4696,
+            "long_frac": 0.2226,
+            "short_frac": 0.7579,
+            "flat_frac": 0.0195,
+            "total_turnover_per_asset": 363.26,
+            "hourly_turnover": 0.020708,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 51.513,
+                "max_dd_pct": -21.773,
+                "ann_sharpe": 0.848,
+                "gross_sum_pct": 48.553,
+                "funding_sum_pct": 1.808,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 20.956,
+                    "max_dd_pct": -28.278,
+                    "funding_cum_pct": 2.485
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 54.135,
+                    "max_dd_pct": -36.054,
+                    "funding_cum_pct": 2.424
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 58.821,
+                    "max_dd_pct": -32.411,
+                    "funding_cum_pct": 0.513
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": 35.871,
+                "max_dd_pct": -22.898,
+                "ann_sharpe": 0.664,
+                "gross_sum_pct": 48.553,
+                "funding_sum_pct": 1.808,
+                "fee_sum_pct": 10.898,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 9.071,
+                    "max_dd_pct": -30.703,
+                    "funding_cum_pct": 2.485
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 37.872,
+                    "max_dd_pct": -37.138,
+                    "funding_cum_pct": 2.424
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 41.996,
+                    "max_dd_pct": -33.154,
+                    "funding_cum_pct": 0.513
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": 26.35,
+                "max_dd_pct": -23.713,
+                "ann_sharpe": 0.542,
+                "gross_sum_pct": 48.553,
+                "funding_sum_pct": 1.808,
+                "fee_sum_pct": 18.163,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 1.804,
+                    "max_dd_pct": -33.043,
+                    "funding_cum_pct": 2.485
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 27.994,
+                    "max_dd_pct": -37.851,
+                    "funding_cum_pct": 2.424
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 31.782,
+                    "max_dd_pct": -33.863,
+                    "funding_cum_pct": 0.513
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -2.019,
+                "max_dd_pct": -26.497,
+                "ann_sharpe": 0.114,
+                "gross_sum_pct": 48.553,
+                "funding_sum_pct": 1.808,
+                "fee_sum_pct": 43.591,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -20.026,
+                    "max_dd_pct": -42.388,
+                    "funding_cum_pct": 2.485
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -1.331,
+                    "max_dd_pct": -40.757,
+                    "funding_cum_pct": 2.424
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 1.478,
+                    "max_dd_pct": -36.534,
+                    "funding_cum_pct": 0.513
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 56.678
+          },
+          "observed_2026": {
+            "n_assets": 3,
+            "n_bars": 8014,
+            "avg_abs_pos": 0.4546,
+            "long_frac": 0.2176,
+            "short_frac": 0.7613,
+            "flat_frac": 0.021,
+            "total_turnover_per_asset": 171.85,
+            "hourly_turnover": 0.021444,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 14.278,
+                "max_dd_pct": -25.072,
+                "ann_sharpe": 0.708,
+                "gross_sum_pct": 16.449,
+                "funding_sum_pct": -0.242,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 12.681,
+                    "max_dd_pct": -23.904,
+                    "funding_cum_pct": 0.372
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 25.152,
+                    "max_dd_pct": -24.913,
+                    "funding_cum_pct": -0.229
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 3.355,
+                    "max_dd_pct": -29.218,
+                    "funding_cum_pct": -0.87
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": 8.536,
+                "max_dd_pct": -26.011,
+                "ann_sharpe": 0.483,
+                "gross_sum_pct": 16.449,
+                "funding_sum_pct": -0.242,
+                "fee_sum_pct": 5.155,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 6.906,
+                    "max_dd_pct": -25.343,
+                    "funding_cum_pct": 0.372
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 19.045,
+                    "max_dd_pct": -25.934,
+                    "funding_cum_pct": -0.229
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -1.885,
+                    "max_dd_pct": -30.13,
+                    "funding_cum_pct": -0.87
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": 4.869,
+                "max_dd_pct": -26.662,
+                "ann_sharpe": 0.333,
+                "gross_sum_pct": 16.449,
+                "funding_sum_pct": -0.242,
+                "fee_sum_pct": 8.592,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 3.221,
+                    "max_dd_pct": -26.288,
+                    "funding_cum_pct": 0.372
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 15.14,
+                    "max_dd_pct": -26.688,
+                    "funding_cum_pct": -0.229
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -5.23,
+                    "max_dd_pct": -30.732,
+                    "funding_cum_pct": -0.87
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -7.018,
+                "max_dd_pct": -29.014,
+                "ann_sharpe": -0.193,
+                "gross_sum_pct": 16.449,
+                "funding_sum_pct": -0.242,
+                "fee_sum_pct": 20.622,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -8.705,
+                    "max_dd_pct": -29.914,
+                    "funding_cum_pct": 0.372
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 2.454,
+                    "max_dd_pct": -29.265,
+                    "funding_cum_pct": -0.229
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -16.065,
+                    "max_dd_pct": -32.797,
+                    "funding_cum_pct": -0.87
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 18.588
+          }
+        }
+      },
+      "arm": "native_rl",
+      "wf_gap_actual": 0
+    },
+    "100": {
+      "pt_file": "ckpt_step_0100.pt",
+      "step": 100,
+      "best_val_score": 2.384031,
+      "best_tokens": [
+        48,
+        56,
+        117,
+        87,
+        84,
+        89,
+        45,
+        126
+      ],
+      "best_formula": "DMI_ADX_14 -> SAR_DIST -> POWER -> MOMENTUM_5 -> TS_RANK_10 -> TS_MAX_10 -> STOCH_K_14 -> IF_GT",
+      "eval": {
+        "norm_mode": "native_cs",
+        "splits_panel": {
+          "train_2023": {
+            "n_assets": 3,
+            "n_bars": 8758,
+            "avg_abs_pos": 0.7241,
+            "long_frac": 0.6866,
+            "short_frac": 0.2512,
+            "flat_frac": 0.0622,
+            "total_turnover_per_asset": 857.7,
+            "hourly_turnover": 0.097933,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 137.736,
+                "max_dd_pct": -21.097,
+                "ann_sharpe": 2.513,
+                "gross_sum_pct": 96.501,
+                "funding_sum_pct": -2.959,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 99.841,
+                    "max_dd_pct": -17.274,
+                    "funding_cum_pct": -2.925
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 72.391,
+                    "max_dd_pct": -16.578,
+                    "funding_cum_pct": -3.682
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 220.523,
+                    "max_dd_pct": -50.943,
+                    "funding_cum_pct": -2.269
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": 83.798,
+                "max_dd_pct": -24.712,
+                "ann_sharpe": 1.822,
+                "gross_sum_pct": 96.501,
+                "funding_sum_pct": -2.959,
+                "fee_sum_pct": 25.731,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 54.62,
+                    "max_dd_pct": -20.701,
+                    "funding_cum_pct": -2.925
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 32.779,
+                    "max_dd_pct": -23.041,
+                    "funding_cum_pct": -3.682
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 148.531,
+                    "max_dd_pct": -53.162,
+                    "funding_cum_pct": -2.269
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": 54.82,
+                "max_dd_pct": -27.03,
+                "ann_sharpe": 1.36,
+                "gross_sum_pct": 96.501,
+                "funding_sum_pct": -2.959,
+                "fee_sum_pct": 42.885,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 30.307,
+                    "max_dd_pct": -23.827,
+                    "funding_cum_pct": -2.925
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 11.564,
+                    "max_dd_pct": -29.616,
+                    "funding_cum_pct": -3.682
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 109.754,
+                    "max_dd_pct": -54.586,
+                    "funding_cum_pct": -2.269
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -15.092,
+                "max_dd_pct": -41.477,
+                "ann_sharpe": -0.251,
+                "gross_sum_pct": 96.501,
+                "funding_sum_pct": -2.959,
+                "fee_sum_pct": 102.924,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -28.414,
+                    "max_dd_pct": -37.887,
+                    "funding_cum_pct": -2.925
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -39.355,
+                    "max_dd_pct": -48.552,
+                    "funding_cum_pct": -3.682
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 15.811,
+                    "max_dd_pct": -59.508,
+                    "funding_cum_pct": -2.269
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 88.0
+          },
+          "dev_2024_2025": {
+            "n_assets": 3,
+            "n_bars": 17542,
+            "avg_abs_pos": 0.7512,
+            "long_frac": 0.717,
+            "short_frac": 0.2401,
+            "flat_frac": 0.0429,
+            "total_turnover_per_asset": 1876.7,
+            "hourly_turnover": 0.106983,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 33.912,
+                "max_dd_pct": -42.301,
+                "ann_sharpe": 0.553,
+                "gross_sum_pct": 55.125,
+                "funding_sum_pct": -6.945,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 98.733,
+                    "max_dd_pct": -27.49,
+                    "funding_cum_pct": -6.718
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -46.388,
+                    "max_dd_pct": -71.371,
+                    "funding_cum_pct": -7.707
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 50.053,
+                    "max_dd_pct": -53.536,
+                    "funding_cum_pct": -6.41
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -23.742,
+                "max_dd_pct": -56.783,
+                "ann_sharpe": -0.093,
+                "gross_sum_pct": 55.125,
+                "funding_sum_pct": -6.945,
+                "fee_sum_pct": 56.301,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 13.557,
+                    "max_dd_pct": -42.331,
+                    "funding_cum_pct": -6.718
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -69.671,
+                    "max_dd_pct": -80.919,
+                    "funding_cum_pct": -7.707
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -14.279,
+                    "max_dd_pct": -64.434,
+                    "funding_cum_pct": -6.41
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -47.612,
+                "max_dd_pct": -67.655,
+                "ann_sharpe": -0.524,
+                "gross_sum_pct": 55.125,
+                "funding_sum_pct": -6.945,
+                "fee_sum_pct": 93.835,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -21.813,
+                    "max_dd_pct": -52.438,
+                    "funding_cum_pct": -6.718
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -79.257,
+                    "max_dd_pct": -85.694,
+                    "funding_cum_pct": -7.707
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -40.988,
+                    "max_dd_pct": -73.398,
+                    "funding_cum_pct": -6.41
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -85.927,
+                "max_dd_pct": -88.834,
+                "ann_sharpe": -2.027,
+                "gross_sum_pct": 55.125,
+                "funding_sum_pct": -6.945,
+                "fee_sum_pct": 225.204,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -78.834,
+                    "max_dd_pct": -83.016,
+                    "funding_cum_pct": -6.718
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -94.514,
+                    "max_dd_pct": -95.695,
+                    "funding_cum_pct": -7.707
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -84.034,
+                    "max_dd_pct": -90.848,
+                    "funding_cum_pct": -6.41
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 31.47
+          },
+          "observed_2026": {
+            "n_assets": 3,
+            "n_bars": 8014,
+            "avg_abs_pos": 0.757,
+            "long_frac": 0.7234,
+            "short_frac": 0.2183,
+            "flat_frac": 0.0582,
+            "total_turnover_per_asset": 859.89,
+            "hourly_turnover": 0.107298,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": -17.95,
+                "max_dd_pct": -31.871,
+                "ann_sharpe": -0.432,
+                "gross_sum_pct": -13.055,
+                "funding_sum_pct": -0.967,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -8.221,
+                    "max_dd_pct": -31.333,
+                    "funding_cum_pct": -1.473
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -11.7,
+                    "max_dd_pct": -35.063,
+                    "funding_cum_pct": -1.331
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -37.97,
+                    "max_dd_pct": -49.057,
+                    "funding_cum_pct": -0.099
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -36.607,
+                "max_dd_pct": -44.158,
+                "ann_sharpe": -1.227,
+                "gross_sum_pct": -13.055,
+                "funding_sum_pct": -0.967,
+                "fee_sum_pct": 25.797,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -29.326,
+                    "max_dd_pct": -41.678,
+                    "funding_cum_pct": -1.473
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -31.509,
+                    "max_dd_pct": -45.4,
+                    "funding_cum_pct": -1.331
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -52.107,
+                    "max_dd_pct": -59.079,
+                    "funding_cum_pct": -0.099
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -46.626,
+                "max_dd_pct": -52.682,
+                "ann_sharpe": -1.756,
+                "gross_sum_pct": -13.055,
+                "funding_sum_pct": -0.967,
+                "fee_sum_pct": 42.994,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -40.627,
+                    "max_dd_pct": -47.717,
+                    "funding_cum_pct": -1.473
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -42.182,
+                    "max_dd_pct": -51.547,
+                    "funding_cum_pct": -1.331
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -59.694,
+                    "max_dd_pct": -65.351,
+                    "funding_cum_pct": -0.099
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -70.773,
+                "max_dd_pct": -73.503,
+                "ann_sharpe": -3.602,
+                "gross_sum_pct": -13.055,
+                "funding_sum_pct": -0.967,
+                "fee_sum_pct": 103.187,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -67.743,
+                    "max_dd_pct": -69.822,
+                    "funding_cum_pct": -1.473
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -68.05,
+                    "max_dd_pct": -71.952,
+                    "funding_cum_pct": -1.331
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -77.966,
+                    "max_dd_pct": -80.649,
+                    "funding_cum_pct": -0.099
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": -19.598
+          }
+        },
+        "splits_n1_cli_sim": {
+          "train_2023": {
+            "n_assets": 3,
+            "n_bars": 8758,
+            "avg_abs_pos": 0.5931,
+            "long_frac": 0.6316,
+            "short_frac": 0.3015,
+            "flat_frac": 0.0669,
+            "total_turnover_per_asset": 595.15,
+            "hourly_turnover": 0.067955,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 140.426,
+                "max_dd_pct": -13.346,
+                "ann_sharpe": 3.123,
+                "gross_sum_pct": 93.17,
+                "funding_sum_pct": -1.091,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 76.136,
+                    "max_dd_pct": -15.286,
+                    "funding_cum_pct": -1.123
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 106.892,
+                    "max_dd_pct": -15.304,
+                    "funding_cum_pct": -1.292
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 236.868,
+                    "max_dd_pct": -23.79,
+                    "funding_cum_pct": -0.857
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": 101.115,
+                "max_dd_pct": -13.895,
+                "ann_sharpe": 2.517,
+                "gross_sum_pct": 93.17,
+                "funding_sum_pct": -1.091,
+                "fee_sum_pct": 17.855,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 47.091,
+                    "max_dd_pct": -16.432,
+                    "funding_cum_pct": -1.123
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 72.693,
+                    "max_dd_pct": -15.841,
+                    "funding_cum_pct": -1.292
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 182.851,
+                    "max_dd_pct": -24.753,
+                    "funding_cum_pct": -0.857
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": 78.546,
+                "max_dd_pct": -14.259,
+                "ann_sharpe": 2.113,
+                "gross_sum_pct": 93.17,
+                "funding_sum_pct": -1.091,
+                "fee_sum_pct": 29.758,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 30.439,
+                    "max_dd_pct": -17.188,
+                    "funding_cum_pct": -1.123
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 53.093,
+                    "max_dd_pct": -16.198,
+                    "funding_cum_pct": -1.292
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 151.739,
+                    "max_dd_pct": -25.389,
+                    "funding_cum_pct": -0.857
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": 17.705,
+                "max_dd_pct": -17.567,
+                "ann_sharpe": 0.7,
+                "gross_sum_pct": 93.17,
+                "funding_sum_pct": -1.091,
+                "fee_sum_pct": 71.418,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -14.348,
+                    "max_dd_pct": -27.228,
+                    "funding_cum_pct": -1.123
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 0.416,
+                    "max_dd_pct": -33.377,
+                    "funding_cum_pct": -1.292
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 67.412,
+                    "max_dd_pct": -29.646,
+                    "funding_cum_pct": -0.857
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 90.375
+          },
+          "dev_2024_2025": {
+            "n_assets": 3,
+            "n_bars": 17542,
+            "avg_abs_pos": 0.6093,
+            "long_frac": 0.6822,
+            "short_frac": 0.3042,
+            "flat_frac": 0.0136,
+            "total_turnover_per_asset": 1337.89,
+            "hourly_turnover": 0.076268,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": -18.363,
+                "max_dd_pct": -43.885,
+                "ann_sharpe": -0.123,
+                "gross_sum_pct": -5.763,
+                "funding_sum_pct": -2.693,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 0.447,
+                    "max_dd_pct": -25.162,
+                    "funding_cum_pct": -2.467
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -50.687,
+                    "max_dd_pct": -57.848,
+                    "funding_cum_pct": -2.952
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -14.539,
+                    "max_dd_pct": -59.417,
+                    "funding_cum_pct": -2.661
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -45.352,
+                "max_dd_pct": -57.311,
+                "ann_sharpe": -0.706,
+                "gross_sum_pct": -5.763,
+                "funding_sum_pct": -2.693,
+                "fee_sum_pct": 40.137,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -32.739,
+                    "max_dd_pct": -41.821,
+                    "funding_cum_pct": -2.467
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -67.063,
+                    "max_dd_pct": -69.675,
+                    "funding_cum_pct": -2.952
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -42.685,
+                    "max_dd_pct": -67.975,
+                    "funding_cum_pct": -2.661
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -58.183,
+                "max_dd_pct": -65.081,
+                "ann_sharpe": -1.094,
+                "gross_sum_pct": -5.763,
+                "funding_sum_pct": -2.693,
+                "fee_sum_pct": 66.894,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -48.52,
+                    "max_dd_pct": -55.266,
+                    "funding_cum_pct": -2.467
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -74.834,
+                    "max_dd_pct": -76.488,
+                    "funding_cum_pct": -2.952
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -56.087,
+                    "max_dd_pct": -73.842,
+                    "funding_cum_pct": -2.661
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -83.611,
+                "max_dd_pct": -84.119,
+                "ann_sharpe": -2.453,
+                "gross_sum_pct": -5.763,
+                "funding_sum_pct": -2.693,
+                "fee_sum_pct": 160.546,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -79.812,
+                    "max_dd_pct": -82.18,
+                    "funding_cum_pct": -2.467
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -90.19,
+                    "max_dd_pct": -90.44,
+                    "funding_cum_pct": -2.952
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -82.717,
+                    "max_dd_pct": -87.222,
+                    "funding_cum_pct": -2.661
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": -13.825
+          },
+          "observed_2026": {
+            "n_assets": 3,
+            "n_bars": 8014,
+            "avg_abs_pos": 0.6082,
+            "long_frac": 0.6824,
+            "short_frac": 0.3046,
+            "flat_frac": 0.013,
+            "total_turnover_per_asset": 621.37,
+            "hourly_turnover": 0.077535,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": -10.223,
+                "max_dd_pct": -21.683,
+                "ann_sharpe": -0.259,
+                "gross_sum_pct": -6.497,
+                "funding_sum_pct": -0.404,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -11.806,
+                    "max_dd_pct": -20.921,
+                    "funding_cum_pct": -0.45
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -13.021,
+                    "max_dd_pct": -30.893,
+                    "funding_cum_pct": -0.537
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -10.78,
+                    "max_dd_pct": -33.395,
+                    "funding_cum_pct": -0.224
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -25.491,
+                "max_dd_pct": -30.743,
+                "ann_sharpe": -0.958,
+                "gross_sum_pct": -6.497,
+                "funding_sum_pct": -0.404,
+                "fee_sum_pct": 18.641,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -26.838,
+                    "max_dd_pct": -29.693,
+                    "funding_cum_pct": -0.45
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -27.753,
+                    "max_dd_pct": -35.113,
+                    "funding_cum_pct": -0.537
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -25.982,
+                    "max_dd_pct": -41.411,
+                    "funding_cum_pct": -0.224
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -34.199,
+                "max_dd_pct": -37.069,
+                "ann_sharpe": -1.424,
+                "gross_sum_pct": -6.497,
+                "funding_sum_pct": -0.404,
+                "fee_sum_pct": 31.068,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -35.409,
+                    "max_dd_pct": -37.154,
+                    "funding_cum_pct": -0.45
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -36.161,
+                    "max_dd_pct": -40.666,
+                    "funding_cum_pct": -0.537
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -34.651,
+                    "max_dd_pct": -46.212,
+                    "funding_cum_pct": -0.224
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -57.411,
+                "max_dd_pct": -58.538,
+                "ann_sharpe": -3.054,
+                "gross_sum_pct": -6.497,
+                "funding_sum_pct": -0.404,
+                "fee_sum_pct": 74.564,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -58.241,
+                    "max_dd_pct": -58.99,
+                    "funding_cum_pct": -0.45
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -58.604,
+                    "max_dd_pct": -60.869,
+                    "funding_cum_pct": -0.537
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -57.746,
+                    "max_dd_pct": -60.125,
+                    "funding_cum_pct": -0.224
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": -8.337
+          }
+        }
+      },
+      "arm": "native_rl",
+      "wf_gap_actual": 0
+    },
+    "240": {
+      "pt_file": "ckpt_step_0240.pt",
+      "step": 240,
+      "best_val_score": 2.399629,
+      "best_tokens": [
+        48,
+        56,
+        117,
+        73,
+        87,
+        84,
+        89,
+        116
+      ],
+      "best_formula": "DMI_ADX_14 -> SAR_DIST -> POWER -> JUMP -> MOMENTUM_5 -> TS_RANK_10 -> TS_MAX_10 -> MAX",
+      "eval": {
+        "norm_mode": "native_cs",
+        "splits_panel": {
+          "train_2023": {
+            "n_assets": 3,
+            "n_bars": 8758,
+            "avg_abs_pos": 0.7824,
+            "long_frac": 0.7507,
+            "short_frac": 0.239,
+            "flat_frac": 0.0104,
+            "total_turnover_per_asset": 885.89,
+            "hourly_turnover": 0.101153,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 238.356,
+                "max_dd_pct": -16.941,
+                "ann_sharpe": 3.189,
+                "gross_sum_pct": 132.837,
+                "funding_sum_pct": -2.589,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 123.569,
+                    "max_dd_pct": -21.629,
+                    "funding_cum_pct": -3.722
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 61.392,
+                    "max_dd_pct": -26.457,
+                    "funding_cum_pct": -4.096
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 775.339,
+                    "max_dd_pct": -39.519,
+                    "funding_cum_pct": 0.052
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": 159.383,
+                "max_dd_pct": -21.825,
+                "ann_sharpe": 2.537,
+                "gross_sum_pct": 132.837,
+                "funding_sum_pct": -2.589,
+                "fee_sum_pct": 26.577,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 70.931,
+                    "max_dd_pct": -25.469,
+                    "funding_cum_pct": -3.722
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 23.663,
+                    "max_dd_pct": -33.895,
+                    "funding_cum_pct": -4.096
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 573.09,
+                    "max_dd_pct": -42.25,
+                    "funding_cum_pct": 0.052
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": 117.257,
+                "max_dd_pct": -24.921,
+                "ann_sharpe": 2.103,
+                "gross_sum_pct": 132.837,
+                "funding_sum_pct": -2.589,
+                "fee_sum_pct": 44.295,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 42.914,
+                    "max_dd_pct": -28.403,
+                    "funding_cum_pct": -3.722
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 3.544,
+                    "max_dd_pct": -38.854,
+                    "funding_cum_pct": -4.096
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 464.918,
+                    "max_dd_pct": -44.002,
+                    "funding_cum_pct": 0.052
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": 16.817,
+                "max_dd_pct": -40.123,
+                "ann_sharpe": 0.584,
+                "gross_sum_pct": 132.837,
+                "funding_sum_pct": -2.589,
+                "fee_sum_pct": 106.307,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -23.644,
+                    "max_dd_pct": -44.36,
+                    "funding_cum_pct": -3.722
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -44.395,
+                    "max_dd_pct": -55.91,
+                    "funding_cum_pct": -4.096
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 205.887,
+                    "max_dd_pct": -49.727,
+                    "funding_cum_pct": 0.052
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 122.237
+          },
+          "dev_2024_2025": {
+            "n_assets": 3,
+            "n_bars": 17542,
+            "avg_abs_pos": 0.7979,
+            "long_frac": 0.772,
+            "short_frac": 0.2179,
+            "flat_frac": 0.0101,
+            "total_turnover_per_asset": 1914.53,
+            "hourly_turnover": 0.10914,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": -0.911,
+                "max_dd_pct": -52.669,
+                "ann_sharpe": 0.227,
+                "gross_sum_pct": 29.521,
+                "funding_sum_pct": -8.107,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 28.576,
+                    "max_dd_pct": -42.488,
+                    "funding_cum_pct": -7.8
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -36.461,
+                    "max_dd_pct": -62.053,
+                    "funding_cum_pct": -9.307
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -20.168,
+                    "max_dd_pct": -70.038,
+                    "funding_cum_pct": -7.215
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -44.208,
+                "max_dd_pct": -67.108,
+                "ann_sharpe": -0.381,
+                "gross_sum_pct": 29.521,
+                "funding_sum_pct": -8.107,
+                "fee_sum_pct": 57.436,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -28.004,
+                    "max_dd_pct": -57.961,
+                    "funding_cum_pct": -7.8
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -64.217,
+                    "max_dd_pct": -76.293,
+                    "funding_cum_pct": -9.307
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -54.813,
+                    "max_dd_pct": -81.186,
+                    "funding_cum_pct": -7.215
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -61.961,
+                "max_dd_pct": -75.513,
+                "ann_sharpe": -0.786,
+                "gross_sum_pct": 29.521,
+                "funding_sum_pct": -8.107,
+                "fee_sum_pct": 95.727,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -51.094,
+                    "max_dd_pct": -66.375,
+                    "funding_cum_pct": -7.8
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -75.599,
+                    "max_dd_pct": -83.459,
+                    "funding_cum_pct": -9.307
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -69.083,
+                    "max_dd_pct": -86.205,
+                    "funding_cum_pct": -7.215
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -90.049,
+                "max_dd_pct": -91.655,
+                "ann_sharpe": -2.201,
+                "gross_sum_pct": 29.521,
+                "funding_sum_pct": -8.107,
+                "fee_sum_pct": 229.744,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -87.373,
+                    "max_dd_pct": -89.551,
+                    "funding_cum_pct": -7.8
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -93.615,
+                    "max_dd_pct": -95.314,
+                    "funding_cum_pct": -9.307
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -91.814,
+                    "max_dd_pct": -95.563,
+                    "funding_cum_pct": -7.215
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 1.911
+          },
+          "observed_2026": {
+            "n_assets": 3,
+            "n_bars": 8014,
+            "avg_abs_pos": 0.81,
+            "long_frac": 0.7779,
+            "short_frac": 0.2094,
+            "flat_frac": 0.0127,
+            "total_turnover_per_asset": 858.88,
+            "hourly_turnover": 0.107173,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": -19.928,
+                "max_dd_pct": -35.547,
+                "ann_sharpe": -0.43,
+                "gross_sum_pct": -14.398,
+                "funding_sum_pct": -0.91,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -3.371,
+                    "max_dd_pct": -31.58,
+                    "funding_cum_pct": -1.538
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -23.141,
+                    "max_dd_pct": -38.495,
+                    "funding_cum_pct": -1.317
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -37.099,
+                    "max_dd_pct": -47.53,
+                    "funding_cum_pct": 0.125
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -38.117,
+                "max_dd_pct": -45.8,
+                "ann_sharpe": -1.155,
+                "gross_sum_pct": -14.398,
+                "funding_sum_pct": -0.91,
+                "fee_sum_pct": 25.766,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -25.385,
+                    "max_dd_pct": -37.108,
+                    "funding_cum_pct": -1.538
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -40.567,
+                    "max_dd_pct": -51.187,
+                    "funding_cum_pct": -1.317
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -51.38,
+                    "max_dd_pct": -58.669,
+                    "funding_cum_pct": 0.125
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -47.887,
+                "max_dd_pct": -54.026,
+                "ann_sharpe": -1.638,
+                "gross_sum_pct": -14.398,
+                "funding_sum_pct": -0.91,
+                "fee_sum_pct": 42.944,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -37.2,
+                    "max_dd_pct": -43.259,
+                    "funding_cum_pct": -1.538
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -49.931,
+                    "max_dd_pct": -58.512,
+                    "funding_cum_pct": -1.317
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -59.052,
+                    "max_dd_pct": -64.808,
+                    "funding_cum_pct": 0.125
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -71.445,
+                "max_dd_pct": -74.164,
+                "ann_sharpe": -3.321,
+                "gross_sum_pct": -14.398,
+                "funding_sum_pct": -0.91,
+                "fee_sum_pct": 103.066,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -65.66,
+                    "max_dd_pct": -67.632,
+                    "funding_cum_pct": -1.538
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -72.531,
+                    "max_dd_pct": -76.521,
+                    "funding_cum_pct": -1.317
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -77.557,
+                    "max_dd_pct": -80.013,
+                    "funding_cum_pct": 0.125
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": -22.267
+          }
+        },
+        "splits_n1_cli_sim": {
+          "train_2023": {
+            "n_assets": 3,
+            "n_bars": 8758,
+            "avg_abs_pos": 0.5635,
+            "long_frac": 0.669,
+            "short_frac": 0.2708,
+            "flat_frac": 0.0602,
+            "total_turnover_per_asset": 565.04,
+            "hourly_turnover": 0.064517,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": 157.159,
+                "max_dd_pct": -12.208,
+                "ann_sharpe": 3.496,
+                "gross_sum_pct": 99.515,
+                "funding_sum_pct": -1.094,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 73.094,
+                    "max_dd_pct": -14.371,
+                    "funding_cum_pct": -1.19
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 100.426,
+                    "max_dd_pct": -10.432,
+                    "funding_cum_pct": -1.34
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 338.52,
+                    "max_dd_pct": -27.45,
+                    "funding_cum_pct": -0.75
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": 117.064,
+                "max_dd_pct": -12.717,
+                "ann_sharpe": 2.893,
+                "gross_sum_pct": 99.515,
+                "funding_sum_pct": -1.094,
+                "fee_sum_pct": 16.951,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 45.684,
+                    "max_dd_pct": -16.122,
+                    "funding_cum_pct": -1.19
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 69.052,
+                    "max_dd_pct": -15.511,
+                    "funding_cum_pct": -1.34
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 271.473,
+                    "max_dd_pct": -28.256,
+                    "funding_cum_pct": -0.75
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": 93.87,
+                "max_dd_pct": -13.055,
+                "ann_sharpe": 2.492,
+                "gross_sum_pct": 99.515,
+                "funding_sum_pct": -1.094,
+                "fee_sum_pct": 28.252,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": 29.864,
+                    "max_dd_pct": -19.706,
+                    "funding_cum_pct": -1.19
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 50.911,
+                    "max_dd_pct": -20.537,
+                    "funding_cum_pct": -1.34
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 232.567,
+                    "max_dd_pct": -28.819,
+                    "funding_cum_pct": -0.75
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": 30.53,
+                "max_dd_pct": -19.478,
+                "ann_sharpe": 1.086,
+                "gross_sum_pct": 99.515,
+                "funding_sum_pct": -1.094,
+                "fee_sum_pct": 67.805,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -13.161,
+                    "max_dd_pct": -32.478,
+                    "funding_cum_pct": -1.19
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 1.422,
+                    "max_dd_pct": -36.306,
+                    "funding_cum_pct": -1.34
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": 125.768,
+                    "max_dd_pct": -30.796,
+                    "funding_cum_pct": -0.75
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 96.647
+          },
+          "dev_2024_2025": {
+            "n_assets": 3,
+            "n_bars": 17542,
+            "avg_abs_pos": 0.5782,
+            "long_frac": 0.7234,
+            "short_frac": 0.2672,
+            "flat_frac": 0.0093,
+            "total_turnover_per_asset": 1276.12,
+            "hourly_turnover": 0.072747,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": -32.202,
+                "max_dd_pct": -46.976,
+                "ann_sharpe": -0.451,
+                "gross_sum_pct": -26.006,
+                "funding_sum_pct": -2.722,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -9.276,
+                    "max_dd_pct": -31.729,
+                    "funding_cum_pct": -2.57
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -60.768,
+                    "max_dd_pct": -64.19,
+                    "funding_cum_pct": -3.05
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -30.413,
+                    "max_dd_pct": -57.731,
+                    "funding_cum_pct": -2.545
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -53.768,
+                "max_dd_pct": -58.44,
+                "ann_sharpe": -1.052,
+                "gross_sum_pct": -26.006,
+                "funding_sum_pct": -2.722,
+                "fee_sum_pct": 38.284,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -38.275,
+                    "max_dd_pct": -45.899,
+                    "funding_cum_pct": -2.57
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -73.234,
+                    "max_dd_pct": -74.87,
+                    "funding_cum_pct": -3.05
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -52.465,
+                    "max_dd_pct": -66.39,
+                    "funding_cum_pct": -2.545
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -64.183,
+                "max_dd_pct": -65.902,
+                "ann_sharpe": -1.452,
+                "gross_sum_pct": -26.006,
+                "funding_sum_pct": -2.722,
+                "fee_sum_pct": 63.806,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -52.254,
+                    "max_dd_pct": -57.977,
+                    "funding_cum_pct": -2.57
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -79.258,
+                    "max_dd_pct": -80.204,
+                    "funding_cum_pct": -3.05
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -63.131,
+                    "max_dd_pct": -72.301,
+                    "funding_cum_pct": -2.545
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -85.343,
+                "max_dd_pct": -85.786,
+                "ann_sharpe": -2.851,
+                "gross_sum_pct": -26.006,
+                "funding_sum_pct": -2.722,
+                "fee_sum_pct": 153.134,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -80.569,
+                    "max_dd_pct": -82.647,
+                    "funding_cum_pct": -2.57
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -91.504,
+                    "max_dd_pct": -91.701,
+                    "funding_cum_pct": -3.05
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -84.854,
+                    "max_dd_pct": -86.807,
+                    "funding_cum_pct": -2.545
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": -35.615
+          },
+          "observed_2026": {
+            "n_assets": 3,
+            "n_bars": 8014,
+            "avg_abs_pos": 0.572,
+            "long_frac": 0.7288,
+            "short_frac": 0.262,
+            "flat_frac": 0.0092,
+            "total_turnover_per_asset": 583.26,
+            "hourly_turnover": 0.07278,
+            "regimes": {
+              "0bp": {
+                "cum_ret_pct": -1.337,
+                "max_dd_pct": -20.881,
+                "ann_sharpe": 0.082,
+                "gross_sum_pct": 2.402,
+                "funding_sum_pct": -0.359,
+                "fee_sum_pct": 0.0,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -10.474,
+                    "max_dd_pct": -19.241,
+                    "funding_cum_pct": -0.508
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": 10.011,
+                    "max_dd_pct": -28.173,
+                    "funding_cum_pct": -0.52
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -6.791,
+                    "max_dd_pct": -26.631,
+                    "funding_cum_pct": -0.049
+                  }
+                }
+              },
+              "3bp": {
+                "cum_ret_pct": -17.176,
+                "max_dd_pct": -23.447,
+                "ann_sharpe": -0.621,
+                "gross_sum_pct": 2.402,
+                "funding_sum_pct": -0.359,
+                "fee_sum_pct": 17.498,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -24.78,
+                    "max_dd_pct": -27.733,
+                    "funding_cum_pct": -0.508
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -7.777,
+                    "max_dd_pct": -29.621,
+                    "funding_cum_pct": -0.52
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -21.719,
+                    "max_dd_pct": -32.641,
+                    "funding_cum_pct": -0.049
+                  }
+                }
+              },
+              "5bp": {
+                "cum_ret_pct": -26.297,
+                "max_dd_pct": -29.681,
+                "ann_sharpe": -1.089,
+                "gross_sum_pct": 2.402,
+                "funding_sum_pct": -0.359,
+                "fee_sum_pct": 29.163,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -33.024,
+                    "max_dd_pct": -34.237,
+                    "funding_cum_pct": -0.508
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -18.009,
+                    "max_dd_pct": -30.584,
+                    "funding_cum_pct": -0.52
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -30.319,
+                    "max_dd_pct": -37.869,
+                    "funding_cum_pct": -0.049
+                  }
+                }
+              },
+              "12bp": {
+                "cum_ret_pct": -51.009,
+                "max_dd_pct": -52.438,
+                "ann_sharpe": -2.724,
+                "gross_sum_pct": 2.402,
+                "funding_sum_pct": -0.359,
+                "fee_sum_pct": 69.991,
+                "per_asset": {
+                  "BTCUSDT": {
+                    "cum_ret_pct": -55.393,
+                    "max_dd_pct": -56.086,
+                    "funding_cum_pct": -0.508
+                  },
+                  "ETHUSDT": {
+                    "cum_ret_pct": -45.68,
+                    "max_dd_pct": -49.802,
+                    "funding_cum_pct": -0.52
+                  },
+                  "SOLUSDT": {
+                    "cum_ret_pct": -53.638,
+                    "max_dd_pct": -57.262,
+                    "funding_cum_pct": -0.049
+                  }
+                }
+              }
+            },
+            "native_sum_log_ret_0bp_pct": 0.16
+          }
+        }
+      },
+      "arm": "native_rl",
+      "wf_gap_actual": 0
+    }
+  }
+}
