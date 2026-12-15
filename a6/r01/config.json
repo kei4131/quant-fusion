@@ -1,0 +1,47 @@
+{
+  "version": "V2-R01.1",
+  "observed": true,
+  "samples": [
+    {
+      "episode_id": "a6_btc_009",
+      "start_index": 59204,
+      "start_time": 1725814800,
+      "start_utc": "2024-09-08 17:00 UTC",
+      "prior_regime": "downtrend"
+    },
+    {
+      "episode_id": "a6_btc_010",
+      "start_index": 62057,
+      "start_time": 1728382500,
+      "start_utc": "2024-10-08 10:15 UTC",
+      "prior_regime": "range_chop"
+    },
+    {
+      "episode_id": "a6_btc_015",
+      "start_index": 76320,
+      "start_time": 1741219200,
+      "start_utc": "2025-03-06 00:00 UTC",
+      "prior_regime": "uptrend"
+    }
+  ],
+  "asset": "BTCUSDT",
+  "selection": "first of each prior regime strictly after ID 008 (avoid interrupted and completed prefix)",
+  "max_bars": 80,
+  "max_skip": 5,
+  "max_rezone": 3,
+  "fee_bps": [
+    0,
+    5,
+    12
+  ],
+  "model": "qwen2.5-7b-instruct-q4_k_m.gguf",
+  "context": 24576,
+  "kv": "q8_0",
+  "output": 512,
+  "seed": 4131,
+  "temperature": 0.3,
+  "cards_per_sign": 2,
+  "port": 18090,
+  "reference": "e0e77cf0e5dd73d013dfba61a26d80399ae4a174",
+  "base": "75777422fe80407731e7fe88ccb0468ddc1aef28"
+}
