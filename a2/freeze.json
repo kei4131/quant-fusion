@@ -1,0 +1,29 @@
+{
+  "version": "EXT-03-A2.1",
+  "observed_until_utc": "2025-12-31T23:59:59Z",
+  "status": "exploratory_candidates_for_time_separation",
+  "data": "Binance USDT spot UTC closed 1h signals, 1m execution",
+  "capital": "cash only, no leverage, reserve whole budget, no concurrent same asset",
+  "fee_bp_each_side": 12,
+  "execution_delay_minutes_and_extra_penetration_bp": [[1,5],[5,10],[15,20]],
+  "inputs": {
+    "A0_logit": "../quant-math/results/logit.json",
+    "SOL_features_and_metric": "../quant-math/a2/results/SOL.json",
+    "SOL_update": "Use only valid prior support cards more than 27 closed hours old. Fixed pre-2024 scaling and tail importance, no refit. Advance memory chronologically.",
+    "entry": "limit = signal close minus depth times 24 hour ATR; require strict penetration; cancel at signal boundary plus wait hours; exit at close of hold-th hour including fill hour",
+    "vol": "12 hours if signal ATR exceeds 1.15 times 96-hour mean ATR, otherwise 24"
+  },
+  "strategies": {
+    "E1": {"mask":"ETH.union","depth":0.35,"wait":3,"hold":24,"exit":"vol"},
+    "E2": {"mask":"ETH.slow","depth":0.25,"wait":1,"hold":24,"exit":"vol"},
+    "E7": {"mask":"ETH.shock","depth":0.5,"wait":3,"hold":24,"exit":"time"},
+    "B2": {"mask":"BTC.base","depth":0.75,"wait":1,"hold":24,"exit":"time"},
+    "S3": {"mask":"SOL.flush and learned safe > 0","depth":0.5,"wait":3,"hold":36,"exit":"time"},
+    "S4": {"mask":"SOL.old and learned safe > 0","depth":0.5,"wait":3,"hold":36,"exit":"time"}
+  },
+  "portfolios": {
+    "rapid_fixed": {"priority":["E2","B2","S4"], "rule":"fixed"},
+    "core_half": {"priority":["E1","B2","S3"], "rule":"half"},
+    "experts_half": {"priority":["E1","E7","B2","S3"], "rule":"half"}
+  }
+}

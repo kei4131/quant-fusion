@@ -1,0 +1,23 @@
+experiments/download.py 0.12
+a1/data.py 0.23
+a1/prep.py 9.43
+a2/ticks.py 4.99
+../quant-ai/a2/search.py T32 35.48
+../quant-ai/a2/search.py random 26.14
+../quant-ai/a2/search.py T64 67.38
+../quant-ai/a2/search.py T128 85.53
+../quant-ai/a2/search.py evolve 21.2
+../quant-ai/a2/search.py pg 27.69
+../quant-ai/a2/anchor.py pg 19.84
+../quant-ai/a2/anchor.py random 10.27
+../quant-ai/a2/search.py gru 36.61
+../quant-ai/a2/anchor.py T32 36.59
+../quant-ai/a2/economic.py 6.94
+../quant-ai/a2/anchored_eval.py 4.97
+a2/study.py 15.27
+a2/candidates.py 5.29
+a2/ablation.py 11.19
+a2/perp.py 1.82
+a2/allocate.py 30.67
+a2/verify.py 5.35
+resource.struct_rusage(ru_utime=443.914952, ru_stime=24.17399, ru_maxrss=2458880, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=2322573, ru_majflt=0, ru_nswap=0, ru_inblock=40528, ru_oublock=311328, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=6095, ru_nivcsw=5829)
