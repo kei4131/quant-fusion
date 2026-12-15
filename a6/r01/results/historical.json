@@ -1,0 +1,27 @@
+{
+  "v0_qwen7b_orig": {
+    "completed": [
+      "a6_btc_001",
+      "a6_btc_004"
+    ],
+    "outside": 2,
+    "diverged": 2,
+    "local_lines": null,
+    "systems": {},
+    "trace_matches": [],
+    "mixed_observed": null
+  },
+  "v0_qwen7b_compact": {
+    "completed": [
+      "a6_btc_001",
+      "a6_btc_002",
+      "a6_btc_003"
+    ],
+    "outside": 3,
+    "diverged": 3,
+    "local_lines": null,
+    "systems": {},
+    "trace_matches": [],
+    "mixed_observed": null
+  }
+}
