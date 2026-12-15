@@ -1,0 +1,15 @@
+{
+  "status": "observed research shortlist, not independently validated",
+  "utc_end_exclusive": "2026-12-15T03:00:00Z",
+  "account": "spot, ETH then BTC then SOL, shared cash, single position or pending order per asset, 50% cost basis per order",
+  "cost_bps_per_side": [0,5,12,20],
+  "delay_minutes_extra_bp": [[1,5],[5,10],[15,20]],
+  "primary_research": {"id":"normal_retest_always","experts":["E_retest","B_joint","S3"]},
+  "alternative": {"id":"normal_retestQ_always","experts":["E_retest","B_joint","S_quality"]},
+  "mechanism_control": {"id":"normal_joint_always","experts":["E_joint","B_joint","S3"]},
+  "fixed_parameter_control": {"id":"test_old","experts":["E_retest","B_old","S3"]},
+  "joint": {"fit":"expanding quarterly","label_maturity_minutes":1800,"features":"quant-math/a4/actions.py FEATURES","fill_C":0.15,"post_alpha":100,"threshold_net_bp_strict":12},
+  "retest": {"condition":"E1 and next closed hour higher","depth_signal_atr":0.25,"wait_after_confirmation_minutes":60,"exit":"E1"},
+  "quality": {"basis":"S3","divide_weight_by":"1 + abs(safe_target)/0.03","maturity":"j+27<i"},
+  "seed":4131
+}
