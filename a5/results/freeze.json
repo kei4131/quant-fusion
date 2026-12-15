@@ -1,0 +1,162 @@
+{
+  "status": "A5 frozen historical controls. No optimization or independent test.",
+  "utc_end_exclusive": "2026-12-15T03:00:00Z",
+  "account": "spot, ETH then BTC then SOL, shared cash, single position or pending order per asset, 50% cost basis per order",
+  "cost_bps_per_side": [
+    0,
+    5,
+    12,
+    20
+  ],
+  "delay_minutes_extra_bp": [
+    [
+      1,
+      5
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      15,
+      20
+    ]
+  ],
+  "primary_research": {
+    "id": "normal_retest_always",
+    "experts": [
+      "E_retest",
+      "B_joint",
+      "S3"
+    ]
+  },
+  "alternative": {
+    "id": "normal_retestQ_always",
+    "experts": [
+      "E_retest",
+      "B_joint",
+      "S_quality"
+    ]
+  },
+  "mechanism_control": {
+    "id": "normal_joint_always",
+    "experts": [
+      "E_joint",
+      "B_joint",
+      "S3"
+    ]
+  },
+  "fixed_parameter_control": {
+    "id": "test_old",
+    "experts": [
+      "E_retest",
+      "B_old",
+      "S3"
+    ]
+  },
+  "joint": {
+    "fit": "expanding quarterly",
+    "label_maturity_minutes": 1800,
+    "features": "quant-math/a4/actions.py FEATURES",
+    "fill_C": 0.15,
+    "post_alpha": 100,
+    "threshold_net_bp_strict": 12,
+    "columns": [
+      "body",
+      "wick",
+      "m6",
+      "m24",
+      "trend",
+      "vol",
+      "risk",
+      "span",
+      "pos",
+      "lag12",
+      "lag24",
+      "lag72",
+      "depth",
+      "width",
+      "accel",
+      "duration",
+      "breakout",
+      "zone",
+      "confluence",
+      "slope",
+      "lowrise",
+      "contract",
+      "support",
+      "volume_recovery"
+    ]
+  },
+  "retest": {
+    "condition": "E1 and next closed hour higher",
+    "depth_signal_atr": 0.25,
+    "wait_after_confirmation_minutes": 60,
+    "exit": "E1"
+  },
+  "quality": {
+    "basis": "S3",
+    "divide_weight_by": "1 + abs(safe_target)/0.03",
+    "maturity": "j+27<i"
+  },
+  "seed": 4131,
+  "pins": {
+    "kei4131/quant-math": "eb2978d2d541d5b2f30e2d89ceda83662ce98f63",
+    "kei4131/quant-ai": "c7225849e09d5d0d22d665c1f7dad8452979c11b",
+    "kei4131/quant-fusion": "151e4ba7510b533aa5c1c30e3d9267b0d7705e37"
+  },
+  "artifacts": {
+    "a3/SHA256SUMS": "bb25bf5a1364cb4b9936e8cb728f874db8ecad152ba61d74e0427aa22c01077e",
+    "a4/SHA256SUMS": "49ac1a4655952cc49c4aa97e472ab8e02d33010b4196e35bdd26d6b0731009dd",
+    "a4/candidates.json": "776f0e75e4deb19353590e128fcc91f018caad9cd924a7219446a7a8f192948f",
+    "a2/freeze.json": "1146240f316af5d66d5f29196483ad52929fa2e7f1edf58a640a895dda5c1837",
+    "../quant-math/a3/scales.json": "994873ff9abd839071353dcd794baaae37c9c5c33b2ca57b5f0eb5ea763903de",
+    "../quant-math/results/logit.json": "8eaff339da277f326e63df105fcc1a47a4f4e5defb9332180a7cfd0b28b341ab",
+    "../quant-math/a2/results/SOL.json": "124be8ec64a3b9f2c5ddfc1b7cfe1d17c62bcf0a52787da7ae9558e136801e8f",
+    "../quant-ai/a3/frozen_cards.py": "fc30b51cc33f57243cf2275a180602d26df553641aa848d865d5f083d56896e6",
+    "../quant-math/a3/frozen_features.py": "9c13452e6253f0efbde83dedff1f702d2c49f2f2d9cc71b33cb670bd411ce565",
+    "a3/locked.py": "f4c8ada976d342922b7057f1b68ce7ebecf693be92dfac07b6aed16649095555",
+    "../quant-ai/a4/results/BTC_weights.npz": "4279a493974e0257119944ce2199b3420294d9f00f4eebccd323b161ad1ff225",
+    "../quant-ai/a4/results/ETH_weights.npz": "5c4c844dfcdcef8f1aa5b9b4c79c9d84189e5b0c1f2c3f15af98edac8e8f060a",
+    "a3/results/asof.json": "01d15c4457b96c8a1d32b0842eff49b80bf259f01ee72da7c7ffb82aed515ff4",
+    "a3/results/data.csv": "6fd935a8bd12db9689eec22390152108a3565d2d7fd4962256f944ff9fdae3c5",
+    "results/sha256.txt": "85444352311c5b99a729c1a1a8ecf6eaffc11fb307593341985d3f6ebce890e8",
+    "a1/results/sources.txt": "af5fbd1fd3ed0fc36bdc6540948c3a79321ceefca123455c0f0195931a882c9c"
+  },
+  "strategies": {
+    "E1": {
+      "mask": "ETH.union",
+      "depth": 0.35,
+      "wait": 3,
+      "hold": 24,
+      "exit": "vol"
+    },
+    "B2": {
+      "mask": "BTC.base",
+      "depth": 0.75,
+      "wait": 1,
+      "hold": 24,
+      "exit": "time"
+    },
+    "S3": {
+      "mask": "SOL.flush and learned safe > 0",
+      "depth": 0.5,
+      "wait": 3,
+      "hold": 36,
+      "exit": "time"
+    }
+  },
+  "B_old": "expand 2024Q1 scale/fill/post throughout, S3 continues updating",
+  "standard": {
+    "delay_min": 1,
+    "strict_extra_bp": 5,
+    "each_side_bp": 12,
+    "timezone": "UTC"
+  },
+  "ids": {
+    "C1": "normal_retest_always",
+    "C2": "normal_retestQ_always",
+    "C3": "normal_joint_always",
+    "control": "test_old"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "random200": {
+    "counts": {
+      "止损": 91,
+      "止盈": 100,
+      "超时平仓": 2,
+      "未成交超时": 7
+    },
+    "n": 193,
+    "avgR": 0.9052478406842784
+  },
+  "first197": {
+    "cards": 180,
+    "credit": 180,
+    "timing": 117,
+    "retrievals": 196,
+    "returned": 9432,
+    "tp": 112,
+    "sl": 67,
+    "fallback_compressions": 7,
+    "active": 75
+  }
+}
