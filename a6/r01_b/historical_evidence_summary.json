@@ -1,0 +1,74 @@
+{
+  "arms": {
+    "v0_qwen7b_orig": {
+      "completed_episodes": [
+        "a6_btc_001",
+        "a6_btc_004"
+      ],
+      "outside_bar_count": 2,
+      "v1_diverged_count": 2,
+      "systems": {
+        "13e9432f73ebcd7fdc67d140770afebda7bd8b92da9943d91351d851b3ef5ec4": {
+          "explicit_tp2": false,
+          "episodes": [
+            "a6_btc_001",
+            "a6_btc_004"
+          ]
+        }
+      },
+      "mixed_tp2_observed": false,
+      "completed_ep_calls": {
+        "a6_btc_001": 52,
+        "a6_btc_004": 10
+      },
+      "completed_ep_calls_sum": 62,
+      "calls_jsonl_lines_on_disk": 170,
+      "interrupted_tail_lines": 108,
+      "matched_trace_lines_count": 53,
+      "matched_trace_line_range": [
+        9,
+        72
+      ],
+      "overlap_with_r01_samples": []
+    },
+    "v0_qwen7b_compact": {
+      "completed_episodes": [
+        "a6_btc_001",
+        "a6_btc_002",
+        "a6_btc_003"
+      ],
+      "outside_bar_count": 3,
+      "v1_diverged_count": 3,
+      "systems": {
+        "6e155cd6df7c4e4125b5d8d01f6d6f5448a638fa61a49bd31cc90ab014c5d11e": {
+          "explicit_tp2": true,
+          "episodes": [
+            "a6_btc_001",
+            "a6_btc_002",
+            "a6_btc_003"
+          ]
+        }
+      },
+      "mixed_tp2_observed": false,
+      "completed_ep_calls": {
+        "a6_btc_001": 83,
+        "a6_btc_002": 129,
+        "a6_btc_003": 4
+      },
+      "completed_ep_calls_sum": 216,
+      "calls_jsonl_lines_on_disk": 230,
+      "interrupted_tail_lines": 14,
+      "matched_trace_lines_count": 145,
+      "matched_trace_line_range": [
+        4,
+        216
+      ],
+      "overlap_with_r01_samples": []
+    }
+  },
+  "three_questions_forensics": {
+    "q1_compact_tp2_mixed": "NO (mixed_observed=False). All 3 completed episodes of v0_qwen7b_compact share one single system prompt SHA-256 (6e155cd6...d11e) with explicit_tp2=True, because the earlier 0-episode run without explicit tp2 was wiped before re-launch.",
+    "q2_393_vs_399_call_discrepancy": "EXPLAINED EXACTLY BY SNAPSHOT TIMING OF INTERRUPTED EPISODE 4 (a6_btc_004): v0_qwen7b_orig has 170 lines (62 completed + 108 interrupted Ep3). v0_qwen7b_compact has 216 completed calls (83+129+4) + interrupted Ep4 calls: 7 calls at 07:38:02 UTC -> 170+223=393 (written to EXPERIMENTS.md); +6 calls during 60s wait -> 170+229=399 (reported in final chat); +1 final in-flight call flushing at 07:39:53 UTC before kill -> 170+230=400 lines currently on disk.",
+    "q3_24576_vs_32768_vs_36864_context": "EXPLAINED BY LLAMA.CPP CLAMPING & BENCH-VS-RUN DIFFERENCE: bench_llm.py passed -c 36864 for Qwen2.5-7B-q8kv, which llama-server clamped to n_ctx_slot=32768 (logged warning n_ctx_seq (36864) > n_ctx_train (32768)); thus llm_benchmark.json logged requested 36864 while llm_benchmark_all.csv recorded effective 32768. The compact run (llama_run_18090.log) passed -c 24576 and initialized n_ctx_slot=24576."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "r01_a_sha": "fdeb9cecf7bb5d318b15f473026677baeecf6dff",
+  "self_ref_sha": "e0e77cf0e5dd73d013dfba61a26d80399ae4a174",
+  "freeze_sha256": "8b781ed9fcf95d6844b99bfe3d7fb91b0a4e2bdd4d6e981e247e57117e77d213",
+  "tests_passed": "56/56 (0 failed, 0 errors, 0 skipped)",
+  "data_sha256": {
+    "BTCUSDT_M15.parquet": "958604ed25131386367606a085059c9b70e9cbe1882b15df1d54c989faf17174",
+    "BTCUSDT_H1.parquet": "c01c5a6bef585655179f7a022a0cfcdc8fc99c53da82af01173b168fb8ca97e0",
+    "BTCUSDT_funding.parquet": "53edd71aeba4427b07f898dc2177f9663744efa16fd6820f4099a61132a1104f"
+  },
+  "model": {
+    "name": "qwen2.5-7b-instruct-q4_k_m.gguf",
+    "sha256": "2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+    "matches_local_fetch_manifest": true
+  },
+  "inference_server": {
+    "binary": "llama-server.exe",
+    "version": "1.1.1-dev (build 13304, commit 2dbf557c4, Clang 22.1.8 Windows x86_64)",
+    "sha256": "623d1f00c4531e2bf5f23a54131297eb614f3c832444cf978b983caaf69c5f40",
+    "args": "-c 24576 -ngl 99 -fa on -ctk q8_0 -ctv q8_0 --cache-reuse 256 -np 1 --port 18090 --host 127.0.0.1 -b 1024 -ub 512",
+    "yarn_enabled": false
+  },
+  "hardware": {
+    "os": "Windows 11 Home China (10.0.26100)",
+    "cpu": "AMD Ryzen 9 7940HX (16C/32T)",
+    "ram_gb": 31.22,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU (8188 MiB VRAM, Driver 566.07)"
+  },
+  "python_env": {
+    "python": "3.12.0",
+    "torch": "2.6.0+cu124 (CUDA: True)",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "httpx": "0.29.0"
+  }
+}

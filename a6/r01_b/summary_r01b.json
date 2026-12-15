@@ -1,0 +1,697 @@
+{
+  "engine_version": "V2-R01.1",
+  "r01_a_sha": "fdeb9cecf7bb5d318b15f473026677baeecf6dff",
+  "freeze_sha256": "8b781ed9fcf95d6844b99bfe3d7fb91b0a4e2bdd4d6e981e247e57117e77d213",
+  "self_ref_sha": "e0e77cf0e5dd73d013dfba61a26d80399ae4a174",
+  "observed_historical_data": true,
+  "confirmed_profitable_strategies": 0,
+  "new_fees_cny": 0,
+  "rule": {
+    "arm": "rule",
+    "cards_total": 3,
+    "episodes": {
+      "a6_btc_009": {
+        "arm": "rule",
+        "episode_id": "a6_btc_009",
+        "start_utc": "2024-09-08 17:00 UTC",
+        "prior_regime": "downtrend",
+        "start_close": 53883.8,
+        "post_20h_ret_pct": 2.662,
+        "status": "closed",
+        "bars": 65,
+        "calls": 0,
+        "errors": 0,
+        "valid_turns": 6,
+        "valid_plans": 1,
+        "invalid_plans": 0,
+        "valid_decides": 5,
+        "invalid_decides": 0,
+        "plan_cycles": [
+          "下跌通道"
+        ],
+        "plan_details": [
+          {
+            "ms": 1725814800000,
+            "error": null,
+            "parsed": {
+              "cycle": "下跌通道",
+              "lower": 53596.5,
+              "reason": "rule_breakout",
+              "skip": 0,
+              "upper": 54700.0
+            }
+          }
+        ],
+        "error_breakdown": {},
+        "ambiguities": 2,
+        "economic_ambiguities": 0,
+        "trade": {
+          "side": "buy",
+          "order_kind": "stop",
+          "entry_px": 54615.6206,
+          "exit_px_weighted": 55308.9002,
+          "entry_ms": 1725834043389,
+          "exit_ms": 1725872965406,
+          "hold_hours": 10.812,
+          "gap_usdt": 0.0,
+          "funding_events": 2,
+          "exits_count": 2,
+          "exit_reasons": [
+            "tp1",
+            "tp2"
+          ],
+          "exit_details": [
+            {
+              "event": "tp1",
+              "ms": 1725834229066,
+              "qty": 0.5,
+              "px": 55110.8203
+            },
+            {
+              "event": "tp2",
+              "ms": 1725872965406,
+              "qty": 0.5,
+              "px": 55506.98
+            }
+          ],
+          "mfe_usdt": 933.3794,
+          "mae_usdt": -205.2206,
+          "mfe_bp": 170.9,
+          "mae_bp": -37.58,
+          "mfe_R": 2.3561,
+          "mae_R": -0.518
+        },
+        "ledger": {
+          "initial_risk_usdt": 396.1597,
+          "actual_entry_risk_usdt": 396.1597,
+          "gross_usdt": 693.2795,
+          "gross_R": 1.75,
+          "funding_usdt": 4.0323,
+          "turnover_usdt": 109924.52,
+          "fee_0bp_usdt": 0.0,
+          "net_0bp_usdt": 697.3119,
+          "net_0bp_bp": 127.676,
+          "net_0bp_R": 1.760179,
+          "fee_5bp_usdt": 54.9623,
+          "net_5bp_usdt": 642.3496,
+          "net_5bp_bp": 117.613,
+          "net_5bp_R": 1.621441,
+          "fee_12bp_usdt": 131.9094,
+          "net_12bp_usdt": 565.4024,
+          "net_12bp_bp": 103.524,
+          "net_12bp_R": 1.427208
+        },
+        "cards_generated_episode": 0,
+        "cards_injected_calls": 0,
+        "ai_telemetry": null
+      },
+      "a6_btc_010": {
+        "arm": "rule",
+        "episode_id": "a6_btc_010",
+        "start_utc": "2024-10-08 10:15 UTC",
+        "prior_regime": "range_chop",
+        "start_close": 62500.0,
+        "post_20h_ret_pct": -0.005,
+        "status": "closed",
+        "bars": 80,
+        "calls": 0,
+        "errors": 0,
+        "valid_turns": 4,
+        "valid_plans": 1,
+        "invalid_plans": 0,
+        "valid_decides": 3,
+        "invalid_decides": 0,
+        "plan_cycles": [
+          "上涨通道"
+        ],
+        "plan_details": [
+          {
+            "ms": 1728382500000,
+            "error": null,
+            "parsed": {
+              "cycle": "上涨通道",
+              "lower": 61941.0,
+              "reason": "rule_breakout",
+              "skip": 0,
+              "upper": 62794.0
+            }
+          }
+        ],
+        "error_breakdown": {},
+        "ambiguities": 2,
+        "economic_ambiguities": 0,
+        "trade": {
+          "side": "sell",
+          "order_kind": "stop",
+          "entry_px": 62494.0382,
+          "exit_px_weighted": 62218.8208,
+          "entry_ms": 1728397030042,
+          "exit_ms": 1728454499999,
+          "hold_hours": 15.964,
+          "gap_usdt": 0.0,
+          "funding_events": 2,
+          "exits_count": 2,
+          "exit_reasons": [
+            "tp1",
+            "timeout"
+          ],
+          "exit_details": [
+            {
+              "event": "tp1",
+              "ms": 1728401606669,
+              "qty": 0.5,
+              "px": 61940.8416
+            },
+            {
+              "event": "timeout",
+              "ms": 1728454499999,
+              "qty": 0.5,
+              "px": 62496.8
+            }
+          ],
+          "mfe_usdt": 658.0382,
+          "mae_usdt": -314.2618,
+          "mfe_bp": 105.3,
+          "mae_bp": -50.29,
+          "mfe_R": 1.4869,
+          "mae_R": -0.7101
+        },
+        "ledger": {
+          "initial_risk_usdt": 442.5573,
+          "actual_entry_risk_usdt": 442.5573,
+          "gross_usdt": 275.2174,
+          "gross_R": 0.62188,
+          "funding_usdt": 5.6281,
+          "turnover_usdt": 124712.86,
+          "fee_0bp_usdt": 0.0,
+          "net_0bp_usdt": 280.8455,
+          "net_0bp_bp": 44.94,
+          "net_0bp_R": 0.634597,
+          "fee_5bp_usdt": 62.3564,
+          "net_5bp_usdt": 218.4891,
+          "net_5bp_bp": 34.962,
+          "net_5bp_R": 0.493697,
+          "fee_12bp_usdt": 149.6554,
+          "net_12bp_usdt": 131.1901,
+          "net_12bp_bp": 20.992,
+          "net_12bp_R": 0.296436
+        },
+        "cards_generated_episode": 0,
+        "cards_injected_calls": 0,
+        "ai_telemetry": null
+      },
+      "a6_btc_015": {
+        "arm": "rule",
+        "episode_id": "a6_btc_015",
+        "start_utc": "2025-03-06 00:00 UTC",
+        "prior_regime": "uptrend",
+        "start_close": 90566.1,
+        "post_20h_ret_pct": -2.294,
+        "status": "closed",
+        "bars": 56,
+        "calls": 0,
+        "errors": 0,
+        "valid_turns": 8,
+        "valid_plans": 1,
+        "invalid_plans": 0,
+        "valid_decides": 7,
+        "invalid_decides": 0,
+        "plan_cycles": [
+          "上涨通道"
+        ],
+        "plan_details": [
+          {
+            "ms": 1741219200000,
+            "error": null,
+            "parsed": {
+              "cycle": "上涨通道",
+              "lower": 87558.0,
+              "reason": "rule_breakout",
+              "skip": 0,
+              "upper": 91000.0
+            }
+          }
+        ],
+        "error_breakdown": {},
+        "ambiguities": 3,
+        "economic_ambiguities": 0,
+        "trade": {
+          "side": "buy",
+          "order_kind": "stop",
+          "entry_px": 90820.3335,
+          "exit_px_weighted": 90965.0239,
+          "entry_ms": 1741225846843,
+          "exit_ms": 1741268884699,
+          "hold_hours": 11.955,
+          "gap_usdt": 0.0,
+          "funding_events": 1,
+          "exits_count": 2,
+          "exit_reasons": [
+            "tp1",
+            "sl"
+          ],
+          "exit_details": [
+            {
+              "event": "tp1",
+              "ms": 1741235989696,
+              "qty": 0.5,
+              "px": 92267.2379
+            },
+            {
+              "event": "sl",
+              "ms": 1741268884699,
+              "qty": 0.5,
+              "px": 89662.8099
+            }
+          ],
+          "mfe_usdt": 1959.9665,
+          "mae_usdt": -1387.4335,
+          "mfe_bp": 215.81,
+          "mae_bp": -152.77,
+          "mfe_R": 1.6932,
+          "mae_R": -1.1986
+        },
+        "ledger": {
+          "initial_risk_usdt": 1157.5236,
+          "actual_entry_risk_usdt": 1157.5236,
+          "gross_usdt": 144.6904,
+          "gross_R": 0.125,
+          "funding_usdt": -2.9279,
+          "turnover_usdt": 181785.36,
+          "fee_0bp_usdt": 0.0,
+          "net_0bp_usdt": 141.7625,
+          "net_0bp_bp": 15.609,
+          "net_0bp_R": 0.122471,
+          "fee_5bp_usdt": 90.8927,
+          "net_5bp_usdt": 50.8699,
+          "net_5bp_bp": 5.601,
+          "net_5bp_R": 0.043947,
+          "fee_12bp_usdt": 218.1424,
+          "net_12bp_usdt": -76.3799,
+          "net_12bp_bp": -8.41,
+          "net_12bp_R": -0.065986
+        },
+        "cards_generated_episode": 0,
+        "cards_injected_calls": 0,
+        "ai_telemetry": null
+      }
+    }
+  },
+  "ai": {
+    "arm": "ai",
+    "cards_total": 0,
+    "episodes": {
+      "a6_btc_009": {
+        "arm": "ai",
+        "episode_id": "a6_btc_009",
+        "start_utc": "2024-09-08 17:00 UTC",
+        "prior_regime": "downtrend",
+        "start_close": 53883.8,
+        "post_20h_ret_pct": 2.662,
+        "status": "no_trade",
+        "bars": 80,
+        "calls": 78,
+        "errors": 76,
+        "valid_turns": 2,
+        "valid_plans": 2,
+        "invalid_plans": 0,
+        "valid_decides": 0,
+        "invalid_decides": 76,
+        "plan_cycles": [
+          "下跌通道",
+          "上涨通道"
+        ],
+        "plan_details": [
+          {
+            "ms": 1725814800000,
+            "error": null,
+            "parsed": {
+              "cycle": "下跌通道",
+              "lower": 53596.5,
+              "reason": "近24根M15显示价格在54480和53596.5之间波动，符合下跌通道特征，且阻力-支撑大于512.52。",
+              "skip": 0,
+              "upper": 54480
+            }
+          },
+          {
+            "ms": 1725834600000,
+            "error": null,
+            "parsed": {
+              "cycle": "上涨通道",
+              "lower": 54181.6,
+              "reason": "K线显示上涨趋势，且波动区间符合要求",
+              "skip": 0,
+              "upper": 55300.0
+            }
+          }
+        ],
+        "error_breakdown": {
+          "Expecting value: line 1 column 1 (char 0)": 76
+        },
+        "ambiguities": 0,
+        "economic_ambiguities": 0,
+        "trade": {
+          "side": null,
+          "order_kind": null,
+          "entry_px": null,
+          "exit_px_weighted": null,
+          "entry_ms": null,
+          "exit_ms": null,
+          "hold_hours": null,
+          "gap_usdt": null,
+          "funding_events": 0,
+          "exits_count": 0,
+          "exit_reasons": [],
+          "exit_details": [],
+          "mfe_usdt": null,
+          "mae_usdt": null,
+          "mfe_bp": null,
+          "mae_bp": null,
+          "mfe_R": null,
+          "mae_R": null
+        },
+        "ledger": {
+          "initial_risk_usdt": 0.0,
+          "actual_entry_risk_usdt": 0.0,
+          "gross_usdt": 0.0,
+          "gross_R": null,
+          "funding_usdt": 0.0,
+          "turnover_usdt": 0.0,
+          "fee_0bp_usdt": 0.0,
+          "net_0bp_usdt": 0.0,
+          "net_0bp_bp": null,
+          "net_0bp_R": null,
+          "fee_5bp_usdt": 0.0,
+          "net_5bp_usdt": 0.0,
+          "net_5bp_bp": null,
+          "net_5bp_R": null,
+          "fee_12bp_usdt": 0.0,
+          "net_12bp_usdt": 0.0,
+          "net_12bp_bp": null,
+          "net_12bp_R": null
+        },
+        "cards_generated_episode": 0,
+        "cards_injected_calls": 0,
+        "ai_telemetry": {
+          "total_prompt_s": 58.92,
+          "total_gen_s": 241.29,
+          "total_infer_s": 300.22,
+          "mean_call_s": 3.849,
+          "mean_gen_tok_s": 47.2,
+          "min_prompt_tokens": 1769,
+          "max_prompt_tokens": 2363,
+          "mean_prompt_tokens": 2306.4,
+          "mean_completion_tokens": 147.0,
+          "finish_reasons": {
+            "stop": 78
+          },
+          "truncated_calls": 0,
+          "diagnostic_markdown_fenced_calls": 76,
+          "diagnostic_inner_json_valid_calls": 78,
+          "diagnostic_decide_sem_pass_if_unfenced": 3,
+          "diagnostic_decide_sem_fail_reasons": {
+            "tp1_below_3atr": 73,
+            "crossed_stop": 2
+          },
+          "diagnostic_marketable_limits": 37,
+          "diagnostic_crossed_stops": 2,
+          "diagnostic_tp1_shortfalls": 73,
+          "diagnostic_counter_cycle_orders": 17,
+          "diagnostic_intended_actions": {
+            "place_limit": 72,
+            "place_stop": 4
+          },
+          "diagnostic_intended_sides": {
+            "buy": 74,
+            "sell": 2
+          },
+          "diagnostic_intended_cycles": {
+            "下跌通道": 20,
+            "上涨通道": 58
+          }
+        }
+      },
+      "a6_btc_010": {
+        "arm": "ai",
+        "episode_id": "a6_btc_010",
+        "start_utc": "2024-10-08 10:15 UTC",
+        "prior_regime": "range_chop",
+        "start_close": 62500.0,
+        "post_20h_ret_pct": -0.005,
+        "status": "no_trade",
+        "bars": 80,
+        "calls": 74,
+        "errors": 73,
+        "valid_turns": 1,
+        "valid_plans": 1,
+        "invalid_plans": 0,
+        "valid_decides": 0,
+        "invalid_decides": 73,
+        "plan_cycles": [
+          "下跌通道"
+        ],
+        "plan_details": [
+          {
+            "ms": 1728382500000,
+            "error": null,
+            "parsed": {
+              "cycle": "下跌通道",
+              "lower": 62160.0,
+              "reason": "K线呈现下跌趋势，且上下边界满足条件。",
+              "skip": 0,
+              "upper": 62753.3
+            }
+          }
+        ],
+        "error_breakdown": {
+          "Expecting value: line 1 column 1 (char 0)": 73
+        },
+        "ambiguities": 0,
+        "economic_ambiguities": 0,
+        "trade": {
+          "side": null,
+          "order_kind": null,
+          "entry_px": null,
+          "exit_px_weighted": null,
+          "entry_ms": null,
+          "exit_ms": null,
+          "hold_hours": null,
+          "gap_usdt": null,
+          "funding_events": 0,
+          "exits_count": 0,
+          "exit_reasons": [],
+          "exit_details": [],
+          "mfe_usdt": null,
+          "mae_usdt": null,
+          "mfe_bp": null,
+          "mae_bp": null,
+          "mfe_R": null,
+          "mae_R": null
+        },
+        "ledger": {
+          "initial_risk_usdt": 0.0,
+          "actual_entry_risk_usdt": 0.0,
+          "gross_usdt": 0.0,
+          "gross_R": null,
+          "funding_usdt": 0.0,
+          "turnover_usdt": 0.0,
+          "fee_0bp_usdt": 0.0,
+          "net_0bp_usdt": 0.0,
+          "net_0bp_bp": null,
+          "net_0bp_R": null,
+          "fee_5bp_usdt": 0.0,
+          "net_5bp_usdt": 0.0,
+          "net_5bp_bp": null,
+          "net_5bp_R": null,
+          "fee_12bp_usdt": 0.0,
+          "net_12bp_usdt": 0.0,
+          "net_12bp_bp": null,
+          "net_12bp_R": null
+        },
+        "cards_generated_episode": 0,
+        "cards_injected_calls": 0,
+        "ai_telemetry": {
+          "total_prompt_s": 55.22,
+          "total_gen_s": 229.57,
+          "total_infer_s": 284.79,
+          "mean_call_s": 3.848,
+          "mean_gen_tok_s": 47.17,
+          "min_prompt_tokens": 1775,
+          "max_prompt_tokens": 2342,
+          "mean_prompt_tokens": 2303.6,
+          "mean_completion_tokens": 147.3,
+          "finish_reasons": {
+            "stop": 74
+          },
+          "truncated_calls": 0,
+          "diagnostic_markdown_fenced_calls": 73,
+          "diagnostic_inner_json_valid_calls": 73,
+          "diagnostic_decide_sem_pass_if_unfenced": 3,
+          "diagnostic_decide_sem_fail_reasons": {
+            "tp1_below_3atr": 69,
+            "inner_json_invalid": 1
+          },
+          "diagnostic_marketable_limits": 41,
+          "diagnostic_crossed_stops": 0,
+          "diagnostic_tp1_shortfalls": 69,
+          "diagnostic_counter_cycle_orders": 72,
+          "diagnostic_intended_actions": {
+            "place_limit": 70,
+            "place_stop": 2
+          },
+          "diagnostic_intended_sides": {
+            "buy": 72
+          },
+          "diagnostic_intended_cycles": {
+            "下跌通道": 73
+          }
+        }
+      },
+      "a6_btc_015": {
+        "arm": "ai",
+        "episode_id": "a6_btc_015",
+        "start_utc": "2025-03-06 00:00 UTC",
+        "prior_regime": "uptrend",
+        "start_close": 90566.1,
+        "post_20h_ret_pct": -2.294,
+        "status": "invalid_plan",
+        "bars": 71,
+        "calls": 72,
+        "errors": 69,
+        "valid_turns": 3,
+        "valid_plans": 3,
+        "invalid_plans": 1,
+        "valid_decides": 0,
+        "invalid_decides": 68,
+        "plan_cycles": [
+          "上涨通道",
+          "上涨通道",
+          "上涨通道"
+        ],
+        "plan_details": [
+          {
+            "ms": 1741219200000,
+            "error": null,
+            "parsed": {
+              "cycle": "上涨通道",
+              "lower": 76955.75,
+              "reason": "K线显示上涨趋势，且阻力与支撑满足条件",
+              "skip": 0,
+              "upper": 91000.0
+            }
+          },
+          {
+            "ms": 1741236300000,
+            "error": null,
+            "parsed": {
+              "cycle": "上涨通道",
+              "lower": 90866.57,
+              "reason": "K线呈现上涨趋势，且上方阻力与下方支撑满足条件",
+              "skip": 0,
+              "upper": 92293.3
+            }
+          },
+          {
+            "ms": 1741269600000,
+            "error": null,
+            "parsed": {
+              "cycle": "上涨通道",
+              "lower": 89432.9,
+              "reason": "K线显示上涨趋势，且上下边界满足条件",
+              "skip": 0,
+              "upper": 91642.3
+            }
+          },
+          {
+            "ms": 1741283100000,
+            "error": "width",
+            "parsed": null
+          }
+        ],
+        "error_breakdown": {
+          "Expecting value: line 1 column 1 (char 0)": 68,
+          "width": 1
+        },
+        "ambiguities": 0,
+        "economic_ambiguities": 0,
+        "trade": {
+          "side": null,
+          "order_kind": null,
+          "entry_px": null,
+          "exit_px_weighted": null,
+          "entry_ms": null,
+          "exit_ms": null,
+          "hold_hours": null,
+          "gap_usdt": null,
+          "funding_events": 0,
+          "exits_count": 0,
+          "exit_reasons": [],
+          "exit_details": [],
+          "mfe_usdt": null,
+          "mae_usdt": null,
+          "mfe_bp": null,
+          "mae_bp": null,
+          "mfe_R": null,
+          "mae_R": null
+        },
+        "ledger": {
+          "initial_risk_usdt": 0.0,
+          "actual_entry_risk_usdt": 0.0,
+          "gross_usdt": 0.0,
+          "gross_R": null,
+          "funding_usdt": 0.0,
+          "turnover_usdt": 0.0,
+          "fee_0bp_usdt": 0.0,
+          "net_0bp_usdt": 0.0,
+          "net_0bp_bp": null,
+          "net_0bp_R": null,
+          "fee_5bp_usdt": 0.0,
+          "net_5bp_usdt": 0.0,
+          "net_5bp_bp": null,
+          "net_5bp_R": null,
+          "fee_12bp_usdt": 0.0,
+          "net_12bp_usdt": 0.0,
+          "net_12bp_bp": null,
+          "net_12bp_R": null
+        },
+        "cards_generated_episode": 0,
+        "cards_injected_calls": 0,
+        "ai_telemetry": {
+          "total_prompt_s": 54.01,
+          "total_gen_s": 219.29,
+          "total_infer_s": 273.29,
+          "mean_call_s": 3.796,
+          "mean_gen_tok_s": 47.06,
+          "min_prompt_tokens": 1775,
+          "max_prompt_tokens": 2340,
+          "mean_prompt_tokens": 2289.0,
+          "mean_completion_tokens": 144.3,
+          "finish_reasons": {
+            "stop": 72
+          },
+          "truncated_calls": 0,
+          "diagnostic_markdown_fenced_calls": 68,
+          "diagnostic_inner_json_valid_calls": 72,
+          "diagnostic_decide_sem_pass_if_unfenced": 8,
+          "diagnostic_decide_sem_fail_reasons": {
+            "tp1_below_3atr": 60
+          },
+          "diagnostic_marketable_limits": 44,
+          "diagnostic_crossed_stops": 0,
+          "diagnostic_tp1_shortfalls": 60,
+          "diagnostic_counter_cycle_orders": 0,
+          "diagnostic_intended_actions": {
+            "place_limit": 68
+          },
+          "diagnostic_intended_sides": {
+            "buy": 68
+          },
+          "diagnostic_intended_cycles": {
+            "上涨通道": 71,
+            "下跌通道": 1
+          }
+        }
+      }
+    }
+  }
+}
